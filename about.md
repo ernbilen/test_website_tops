@@ -54,9 +54,9 @@ Mike Pesko, University of Missouri \\
 Ce Shang, Ohio State University \\
 Justin White, Boston University 
 
-##Former Executive Board Members
+## Former Executive Board Members
 Michael Darden, Johns Hopkins University \\
-Catherine Maclean, George Mason University \\
+Catherine Maclean, George Mason University
 
 
 <br><br>
