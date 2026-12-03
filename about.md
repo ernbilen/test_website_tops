@@ -5,7 +5,6 @@ The Tobacco Online Policy Seminar (TOPS) is a free multidisciplinary, internatio
 ## Executive Board<sup>[*](#myfootnote1)</sup>
 Director: Mike Pesko, University of Missouri <img src="https://img.icons8.com/fluent/20/000000/twitter.png"/>[@mikepesko](https://twitter.com/mikepesko) <img src="https://upload.wikimedia.org/wikipedia/commons/7/7a/Bluesky_Logo.svg" style="width:20px; height:auto; vertical-align:middle;"/>[
 @mikepesko.bsky.social](https://bsky.app/profile/mikepesko.bsky.social)\\
-Member: Michael Darden, Johns Hopkins University \\
 Member: Jamie Hartmann-Boyce, University of Massachusetts Amherst <img src="https://upload.wikimedia.org/wikipedia/commons/7/7a/Bluesky_Logo.svg" style="width:20px; height:auto; vertical-align:middle;"/>[
 @jhb19.bsky.social](https://bsky.app/profile/jhb19.bsky.social) \\
 Member: Ce Shang, Ohio State University <img src="https://img.icons8.com/fluent/20/000000/twitter.png"/>[@Ce_Shang_HE](https://twitter.com/Ce_Shang_HE) \\
@@ -21,6 +20,7 @@ John Cawley, Syracuse University \\
 Christopher Carpenter, Vanderbilt University \\
 Frank Chaloupka, University of Illinois-Chicago \\
 Kenneth Michael Cummings, Medical University of South Carolina \\
+Michael Darden, Johns Hopkins University \\
 Dhaval Dave, Bentley University \\
 Cristine Delnevo, Rutgers University \\
 Jeffrey Drope, Johns Hopkins University \\
@@ -54,14 +54,18 @@ Mike Pesko, University of Missouri \\
 Ce Shang, Ohio State University \\
 Justin White, Boston University 
 
+##Former Executive Board Members
+Michael Darden, Johns Hopkins University \\
+Catherine Maclean, George Mason University \\
+
+
 <br><br>
 
 
 ***
 <a name="myfootnote1">*</a>: TOPS is governed by the unanimous consent of all executive board members. Each executive board member is committed to carrying out a strong research program free of tobacco industry influence. To this end, executive board members agree to accept no funding (including payment or reimbursement) or formal participation (e.g., board membership) with the tobacco industry, foundations they support, or individuals or entities that currently consult for the tobacco industry. We define the tobacco industry as any company that manufactures commercial tobacco products or is owned in part or in whole by a commercial tobacco manufacturer. We also agree to list all current and historical funding over the prior 10 years related to tobacco below. Any legally required payments from the tobacco industry (e.g., court depositions) will be disclosed below and donated to an anti-tobacco cause.
 
-•	Pesko: National Institutes of Health (USA), Food and Drug Administration (USA), Agency for Healthcare Research and Quality, American Cancer Society, Health Canada, Joseph Saveri Law Firm (for expert witness testimony on harms to e-cigarette consumers from industry business practices), National Bureau of Economic Research, University of Kentucky’s Institute for the Study of Free Enterprise, and Virginia Foundation for Healthy Youth \\
-•	Darden: Food and Drug Administration (USA) \\
+•	Pesko: National Institutes of Health (USA), Food and Drug Administration (USA), American Cancer Society, Health Canada, Joseph Saveri Law Firm (for expert witness testimony on harms to e-cigarette consumers from industry business practices), University of Kentucky’s Institute for the Study of Free Enterprise, and Virginia Foundation for Healthy Youth \\
 •	Hartmann-Boyce: National Institutes of Health (USA), Food and Drug Administration (USA), British Heart Foundation, Cancer Research UK, Cochrane, National Institute of Health and Care Research (UK), Truth Initiative, and World Health Organization \\
 •	Shang: National Institutes of Health (USA), Food and Drug Administration (USA), American Heart Association, Bloomberg Philanthropies, Blue Cross and Blue Shield of Minnesota, Canadian Institutes for Health Research, Presbyterian Health Foundation, Tobacco Settlement Endowment Trust, and World Heart Federation \\
 •   White: National Institutes of Health (USA), Food and Drug Administration (USA), Abdul Latif Jameel Poverty Action Lab (J-PAL), American Cancer Society, Arnold Ventures, Blue Shield of California Foundation, California Department of Public Health, California Tobacco-Related Disease Research Program, Massachusetts Gaming Commission, Robert Wood Johnson Foundation, and The California Endowment
