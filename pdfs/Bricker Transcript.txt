@@ -1,0 +1,1482 @@
+WEBVTT
+
+1
+00:00:03.720 --> 00:00:16.149
+Yoonseo Mok: Welcome to the Tobacco Online Policy Seminar Tops. Thank you for joining us today. I'm Yozo Mok, a PhD candidate in epidemiology at the University of Michigan School of Public Health.
+
+2
+00:00:16.510 --> 00:00:31.360
+Yoonseo Mok: COPS is organized by Mike Pesko at University of Missouri, C. Shang at the Ohio State University, Jamie Hartman-Boyce at University of Massachusetts Amherst, and Justin White at Boston University.
+
+3
+00:00:32.100 --> 00:00:46.400
+Yoonseo Mok: The seminar will be one hour with questions from the moderator and discussant. The audience may post questions and comments in the Q&A panel, and the moderator will draw from these questions and comments and conversation with the presenter.
+
+4
+00:00:46.600 --> 00:00:56.790
+Yoonseo Mok: Please review the guidelines on TobaccoPolicy.org for acceptable questions. Please keep the questions professional and related to the research being discussed.
+
+5
+00:00:56.960 --> 00:01:07.049
+Yoonseo Mok: Questions that meet the seminar series guidelines will be shared with the presenter afterwards, even if they are not read aloud. Your questions are very much appreciated.
+
+6
+00:01:07.050 --> 00:01:24.699
+Yoonseo Mok: This presentation is being video recorded and will be made available along with the presentation slides on the TOPS website, TobaccoPolicy.org. I will turn the presentation over to today's moderator, Jamie Harmon-Boyce from the University of Massachusetts Amherst, to introduce our speaker.
+
+7
+00:01:25.370 --> 00:01:37.520
+Jamie Hartmann-Boyce: Thank you so much. So today, we continue our winter season with a Grand Rounds presentation by Jonathan Bricker, entitled Digital Smoking Cessation at Scale, What Works, Who Benefits, and What Should We Fund?
+
+8
+00:01:37.690 --> 00:01:42.810
+Jamie Hartmann-Boyce: This presentation was selected by a competitive review process by submission through the TOPS website.
+
+9
+00:01:43.290 --> 00:02:01.480
+Jamie Hartmann-Boyce: Dr. Jonathan B. Bricker is the Endowed Chair in Cancer Prevention, Professor of Public Health Sciences, and Director of the Health and Behavioral Innovations in Technology, or HABIT, lab at Fred Hutchinson Cancer Center. He is also an affiliate professor in the Department of Psychiatry and Behavioral Sciences at the University of Washington.
+
+10
+00:02:01.600 --> 00:02:13.359
+Jamie Hartmann-Boyce: His team develops, tests, and disseminates digital tools to help people quit smoking, including I Can Quit, a smartphone app based on acceptance and commitment therapy, and Quitbot, a conversational chatbot.
+
+11
+00:02:13.660 --> 00:02:30.130
+Jamie Hartmann-Boyce: His research uses randomized trials to evaluate these tools for efficacy, including among adults with cancer, Hispanics, American Indians, and Alaskan Natives. These digital interventions have been downloaded over 350,000 times. Dr. Bricker, thank you for presenting for us today.
+
+12
+00:02:31.700 --> 00:02:38.919
+Jonathan Bricker: Well, thank you so much for that introduction. It is an absolute pleasure for me to be here today.
+
+13
+00:02:39.040 --> 00:02:43.019
+Jonathan Bricker: And share with you our work from the Habit Lab.
+
+14
+00:02:43.910 --> 00:02:46.949
+Jonathan Bricker: And so, let's go ahead and get started.
+
+15
+00:02:47.160 --> 00:02:55.420
+Jonathan Bricker: And I also want to thank my former postdoc, Roger Vilarda, for serving as discussant, who you'll meet in a moment.
+
+16
+00:02:56.190 --> 00:02:59.889
+Jonathan Bricker: Let's get started here. Let's advance these slides.
+
+17
+00:03:00.460 --> 00:03:06.690
+Jonathan Bricker: So, first of all, I would like to, thank the NIH for supporting our lab's work.
+
+18
+00:03:07.380 --> 00:03:19.180
+Jonathan Bricker: The grants numbers that are listed here are… indicate the studies that I'll be talking about today. I have no other funding to disclose.
+
+19
+00:03:19.920 --> 00:03:23.369
+Jonathan Bricker: So, just to frame the issue of
+
+20
+00:03:23.880 --> 00:03:34.389
+Jonathan Bricker: where are we trying to make an impact? There's a great disparity between the number of adults who want to quit smoking
+
+21
+00:03:34.390 --> 00:03:50.570
+Jonathan Bricker: Which is 67% of adults who smoke want to quit, versus those who actually seek treatment. That's about 38% of those who want to quit. And that's typically counseling or medications.
+
+22
+00:03:51.030 --> 00:04:00.659
+Jonathan Bricker: And what's missing in that is a route that could be much more accessible and more cost-effective, and that is a digital intervention.
+
+23
+00:04:01.000 --> 00:04:07.650
+Jonathan Bricker: And that's where this talk lies, and that's where our intervention program focuses.
+
+24
+00:04:08.200 --> 00:04:25.359
+Jonathan Bricker: And so, there are 3 questions I want to talk about today, and we'll have a moment to pause after we discuss each one. First of all, what works? What digital interventions work for long-term smoking cessation? Who benefits?
+
+25
+00:04:25.360 --> 00:04:31.370
+Jonathan Bricker: In terms of populations that have disproportionate, need.
+
+26
+00:04:31.390 --> 00:04:46.960
+Jonathan Bricker: And what should we fund? So, what should foundations, philanthropy, and the government fund going forward on the issue of digital cessation interventions? The goal should be to achieve the greatest population-level impact.
+
+27
+00:04:47.440 --> 00:05:03.960
+Jonathan Bricker: So, I want to make a contrast between the two interventions that we typically test. So, in our, in our studies, we often focus on acceptance and commitment therapy, and that is also known as ACT.
+
+28
+00:05:04.160 --> 00:05:22.399
+Jonathan Bricker: And so, you'll see that thread throughout the studies, and all the studies I'm going to talk about today have that as the theoretical framework of the behavioral intervention. So, in a nutshell, ACT is an intervention that helps you notice internal sensations, thoughts, emotions.
+
+29
+00:05:22.400 --> 00:05:31.690
+Jonathan Bricker: That can trigger smoking. And then to learn skills on how to make room for them, to allow them to come and go on their own without trying to control them.
+
+30
+00:05:31.810 --> 00:05:49.990
+Jonathan Bricker: And concomitant with that acceptance work is focusing on values, so what matters to you? We all have values, so they could be taking care of our bodies, caring for our families, our spirituality, and using those values to connect to taking actions to quit smoking.
+
+31
+00:05:49.990 --> 00:05:54.059
+Jonathan Bricker: So, acceptance and values are the core concepts of ACT,
+
+32
+00:05:54.060 --> 00:06:04.170
+Jonathan Bricker: And we're using that in the context of smoking cessation. In contrast, standard clinical practice-based guidelines focus on identifying smoking triggers.
+
+33
+00:06:04.310 --> 00:06:23.400
+Jonathan Bricker: Using coping strategies that are mainly focused on trying to control, avoid, tamp down internal experiences, so thoughts, emotions, sensations. So you have an avoidance paradigm versus an act, an acceptance or openness paradigm.
+
+34
+00:06:23.520 --> 00:06:24.430
+Jonathan Bricker: And that's…
+
+35
+00:06:24.520 --> 00:06:44.270
+Jonathan Bricker: principally the difference between them. And the question we ask is, if you take this act-based acceptance approach, are you going to have a benefit over and above what you would find in a clinical practice guideline approach? So that's kind of a central question that guides our work.
+
+36
+00:06:44.980 --> 00:06:48.939
+Jonathan Bricker: The program I want to focus on today is called I Can Quit.
+
+37
+00:06:49.430 --> 00:07:11.949
+Jonathan Bricker: I Can Quit is an act-based intervention for quitting smoking, and as you can see in the left-hand side, it's a… when you go into the app, you have tiles, and you click on a tile, and a tile provides you some educational tools that teach you how to notice internal experience. So notice your urges, be willing to have them.
+
+38
+00:07:11.950 --> 00:07:18.990
+Jonathan Bricker: And… Then, to focus on your values. And so it's a structured practice that goes through different levels.
+
+39
+00:07:19.200 --> 00:07:35.030
+Jonathan Bricker: They are structured before you quit smoking, before your quit date, and then they're structured after your quit date, where we're typically focused on values and filling your life with meaningful experiences in the absence of smoking.
+
+40
+00:07:35.250 --> 00:07:50.480
+Jonathan Bricker: So, there's also just-in-time support, so you can go into the app whenever you wish, if you need tools for trying to quit. So, what's an immediate thing I want? If I want to deal with a craving right now, what do I do?
+
+41
+00:07:50.480 --> 00:07:53.070
+Jonathan Bricker: How do I respond to that craving?
+
+42
+00:07:53.070 --> 00:08:10.550
+Jonathan Bricker: And what's a quick tool I can get. So we have condensed those into a library of quick tools, typically one sentence or two, that gives you a quick idea of how to use an ACT acceptance-based tool. So that's immediate urge help. Then you'll see also a tile.
+
+43
+00:08:10.550 --> 00:08:29.059
+Jonathan Bricker: urge passed. So our prior data has suggested that the more you're aware of your urges, and the more you practice having an urge, let it pass, not have a cigarette, the more likely you are to quit. So we made that a tracking metric for study participants, or for anyone who uses the app.
+
+44
+00:08:29.650 --> 00:08:42.719
+Jonathan Bricker: The comparison was the National Cancer Institute's Quit Guide. Now, the Quit Guide follows evidence-based guidelines for smoking cessation. It has you track, it gives you some coping strategies.
+
+45
+00:08:42.720 --> 00:08:56.269
+Jonathan Bricker: That mainly focus on avoidance, so, like, chewing on hard candy, or drinking water, or thinking of something else, or engaging in a jigsaw puzzle, or some other activity to get you
+
+46
+00:08:56.270 --> 00:09:03.210
+Jonathan Bricker: Away from thoughts, emotions, sensations. There's nothing wrong with that, it's just philosophically a different approach.
+
+47
+00:09:03.320 --> 00:09:16.949
+Jonathan Bricker: So, that was our guidance, and we wanted something that had evidence behind it, we wanted something that was free and publicly available, and so we chose the NCI's Quick Guide, and they were supportive of us using that.
+
+48
+00:09:17.370 --> 00:09:18.810
+Jonathan Bricker: We did a trial.
+
+49
+00:09:19.050 --> 00:09:24.409
+Jonathan Bricker: The trial, was of 2,415 study participants.
+
+50
+00:09:24.410 --> 00:09:41.759
+Jonathan Bricker: They were from all 50 states, and they were individually randomized to either get the I Can Quit program or the Quit Guide program. We followed them up for 12 months, and our data retention rate was 87% overall, and did not differ between the two study arms.
+
+51
+00:09:42.030 --> 00:09:56.949
+Jonathan Bricker: Our main outcome is no smoking at all in the last 30 days at the 12-month follow-up. We used a self-reported smoking cessation outcome for reasons I could talk about. That was our main outcome of the trial. So here are the results.
+
+52
+00:09:57.120 --> 00:10:22.029
+Jonathan Bricker: What we found was a 28% success rate in the I Can Quit program at the 12-month follow-up, as compared to 21% in the Quit Guide. So that's an absolute difference to 7%. And what that translates into is about a net benefit of 7,000 more people quitting smoking for every 100,000 that you provide.
+
+53
+00:10:22.030 --> 00:10:28.110
+Jonathan Bricker: the treatment to. And so, that is a, that's a population-level benefit.
+
+54
+00:10:28.110 --> 00:10:46.109
+Jonathan Bricker: And so, we, to date, we found this is the only one we're aware of, only app we're aware of that has Phase III randomized trial efficacy for a general population of smokers. And then the citation for that is available if you're interested, shown below.
+
+55
+00:10:46.220 --> 00:10:54.509
+Jonathan Bricker: So, I want to just pause here and give a chance for my wonderful colleague, Roger Vilarda, to ask questions.
+
+56
+00:10:55.810 --> 00:11:05.089
+Jamie Hartmann-Boyce: Thank you so much! So, our discussant today is Dr. Roger Vilardaga, a digital health researcher from the Department of Implementation Science at Wake Forest University.
+
+57
+00:11:05.090 --> 00:11:05.800
+Jonathan Bricker: Thanks.
+
+58
+00:11:05.800 --> 00:11:07.149
+Jamie Hartmann-Boyce: So much for joining us.
+
+59
+00:11:09.230 --> 00:11:13.249
+Roger Vilardaga: Hi, well, thank you. Hi, everyone, and it's a pleasure to be here.
+
+60
+00:11:13.690 --> 00:11:16.080
+Roger Vilardaga: So…
+
+61
+00:11:16.560 --> 00:11:23.269
+Roger Vilardaga: One question I had initially is, you know, by design, in theory, the different apps that you designed.
+
+62
+00:11:23.800 --> 00:11:40.970
+Roger Vilardaga: targeted different processes, right? And I'm not sure if we're gonna tackle that later on, but I was just wondering, did you find anything in your studies where the actual comparator moved some of the ACT processes, also targeted by the ACT app?
+
+63
+00:11:41.010 --> 00:11:46.100
+Roger Vilardaga: So, you know, acceptance of cravings is one of those processes, starting an app, enact.
+
+64
+00:11:46.480 --> 00:11:53.129
+Roger Vilardaga: So, do you have an indication if the control app also moved those processes in any way?
+
+65
+00:11:53.730 --> 00:12:01.800
+Jonathan Bricker: I love that question. So, I am going to touch on this in the next phase of the talk. There's a paper we published
+
+66
+00:12:01.800 --> 00:12:16.120
+Jonathan Bricker: I'm going to highlight the key findings of where we… we did look at that, so I don't want to… I don't want to preempt that. The… embedded in your question also is this issue of, well, did you see acceptance move in the control arm?
+
+67
+00:12:16.120 --> 00:12:17.380
+Jonathan Bricker: We,
+
+68
+00:12:17.610 --> 00:12:30.980
+Jonathan Bricker: I'll just say, not nearly to the extent that we found in the ACT program, but I want to… I wanna, I wanna flesh that out further when we have the data to… to share in the next slide. So it's a… it's a great question.
+
+69
+00:12:34.040 --> 00:12:34.750
+Jamie Hartmann-Boyce: Anything else?
+
+70
+00:12:34.750 --> 00:12:36.430
+Roger Vilardaga: Thank you. No more questions.
+
+71
+00:12:36.870 --> 00:12:48.010
+Jamie Hartmann-Boyce: Great, so audience members, please do submit questions via our Q&A. As the moderator, I'm going to take the privilege to ask a question or two at this point, about
+
+72
+00:12:48.050 --> 00:12:57.700
+Jamie Hartmann-Boyce: My first question, I'm pretty familiar with trials in general in this field, and I think that your retention rate at 12 months is pretty phenomenal.
+
+73
+00:12:57.720 --> 00:13:10.199
+Jamie Hartmann-Boyce: Could you talk us through that? You know, is it because it's a light-touch trial and because you went for self-report? You said you could talk a little bit about your reasons for self-report as well, but I'm just curious about the processes that took place in this trial.
+
+74
+00:13:10.490 --> 00:13:15.309
+Jonathan Bricker: Okay, so I want to unpack a couple of the questions in there. It's a great… those are great questions.
+
+75
+00:13:15.370 --> 00:13:26.909
+Jonathan Bricker: So we have published a number of papers that you can look up. One was by a former postdoc, Noreen Watson, published in
+
+76
+00:13:26.910 --> 00:13:39.430
+Jonathan Bricker: 20… 2018, where we go through the entire process of how we recruit and how we retain. My former staff scientist, Jamie Hafner, wrote a similar paper in
+
+77
+00:13:39.750 --> 00:13:55.110
+Jonathan Bricker: 2015… 2013, I believe, on a prior trial, that goes through our process. This… the quickest way to explain it is that we have a protocol that we've honed over the years of sequenced
+
+78
+00:13:55.110 --> 00:14:06.430
+Jonathan Bricker: outreaches to study participants, and I think the most important takeaway is if you give people a time-limited incentive to complete their outcome assessment.
+
+79
+00:14:06.440 --> 00:14:20.190
+Jonathan Bricker: It's very effective. We typically get 67% of everyone who we reach out, of everyone who completes an outcome survey, 67% will complete that in 24 hours, because
+
+80
+00:14:20.350 --> 00:14:25.070
+Jonathan Bricker: Because we offer them a $10 extra incentive
+
+81
+00:14:25.140 --> 00:14:31.810
+Jonathan Bricker: So there's an Act Now incentive, you know, you get a reinfor… a time-limited reinforcer,
+
+82
+00:14:31.810 --> 00:14:51.850
+Jonathan Bricker: And so, that's not the only reason. There's many things you'll see, and if you want to… we've had other people copy our process and get similar types of results. So this is replicable, and I encourage people to use it, adapt it as they see fit. But, it really comes down to having, you know, a clear
+
+83
+00:14:51.850 --> 00:15:01.940
+Jonathan Bricker: Sequence, of, of, of how to retain, phone follow-up, mail survey, etc.
+
+84
+00:15:01.950 --> 00:15:08.500
+Jonathan Bricker: As far as why did we do self-report, there's a couple reasons. One is, the…
+
+85
+00:15:08.740 --> 00:15:28.679
+Jonathan Bricker: the… there's a lot of hand-wringing in our field on how to do remote biochemical data collection, and we've published some papers on this problem as well. It's very difficult to get, verify who's providing the information, and to get retention, and so…
+
+86
+00:15:28.860 --> 00:15:39.380
+Jonathan Bricker: The clinical practice, the guidelines from the SR&T for biochemical status say if you have a low-touch intervention that is remote.
+
+87
+00:15:39.510 --> 00:15:51.049
+Jonathan Bricker: the… the likelihood of a disparity between self-reported biochemicals should be lower. It should be at… so they don't… they don't have concerns about it. And so…
+
+88
+00:15:51.460 --> 00:16:00.840
+Jonathan Bricker: We… we still are exploring, and we're doing this in our other trials currently, how to best improve this problem, because this is a serious problem in the field.
+
+89
+00:16:01.130 --> 00:16:06.819
+Jonathan Bricker: Our… what we ultimately weighed in was it would be unlikely to see a differential
+
+90
+00:16:06.930 --> 00:16:24.939
+Jonathan Bricker: bias in reporting between the two arms, because they're blinded. And so we… we went with the self-report for those reasons, but it's a… it's an issue that's fraught for our field, and it's… it's not a… there's no simple, one… one-size-fits-all answer.
+
+91
+00:16:25.410 --> 00:16:29.779
+Jamie Hartmann-Boyce: Thank you, and it touches on, a question in the Q&A about
+
+92
+00:16:30.260 --> 00:16:40.250
+Jamie Hartmann-Boyce: how reliable the self-report is, right? So there's that question about the differential, misreport, which, if we look at this R&T guidance.
+
+93
+00:16:40.450 --> 00:16:49.779
+Jamie Hartmann-Boyce: Given they're receiving kind of similar levels of low-touch treatment, maybe we're not as concerned about… but are you concerned about those absolute numbers in terms of reliability?
+
+94
+00:16:50.160 --> 00:17:06.660
+Jonathan Bricker: Well, we have done a study I'm going to talk about in Part 2, where we did with cancer patients, in that, where we did do biochemical in a random sample of study participants, and we found the misreport rate was extremely low.
+
+95
+00:17:06.680 --> 00:17:25.690
+Jonathan Bricker: So, we're not concerned. Of course, we don't know it for this trial. That wasn't what we chose to do. But, we didn't see it in that study. We're doing it in two other studies right now. But is that possible?
+
+96
+00:17:25.750 --> 00:17:31.120
+Jonathan Bricker: The absolute success rate? It's potential. Absolutely. It's potential that it could be lower.
+
+97
+00:17:31.610 --> 00:17:33.819
+Jonathan Bricker: It looks like Roger has a question.
+
+98
+00:17:35.220 --> 00:17:48.709
+Roger Vilardaga: Yeah, I mean, I think the… the beauty of using self-report only in this large trial is that it really allowed to have one of the largest trials ever done on a digital intervention for smoking cessation.
+
+99
+00:17:48.890 --> 00:17:55.280
+Roger Vilardaga: I think the logistics and the cost of applying biochemical verification in such a large sample would have been…
+
+100
+00:17:55.470 --> 00:17:59.190
+Roger Vilardaga: you know, greater. I'm not saying… I'm not saying it's not possible, definitely it is.
+
+101
+00:17:59.600 --> 00:18:05.489
+Roger Vilardaga: But if you can allow that, my concern is not about the differential rate of
+
+102
+00:18:05.740 --> 00:18:11.850
+Roger Vilardaga: quit… the differential quit rate across arms, I mean, because I think, if anything.
+
+103
+00:18:12.070 --> 00:18:17.780
+Roger Vilardaga: Even if you find an effect, the nominal effect, the absolute effect, would be lower
+
+104
+00:18:17.950 --> 00:18:20.760
+Roger Vilardaga: My concerns about that, you know,
+
+105
+00:18:20.990 --> 00:18:23.510
+Roger Vilardaga: If we're interested in the impact.
+
+106
+00:18:23.680 --> 00:18:35.849
+Roger Vilardaga: I think it's still important to estimate the true effect of an intervention at the population level, so that we know with more precision how many people will benefit from a certain treatment.
+
+107
+00:18:35.940 --> 00:18:48.350
+Roger Vilardaga: So the way I see it, you know, this trial has a tremendous impact because of what it did in such a large sample. We can do that in a very large scale. When it comes to really
+
+108
+00:18:48.410 --> 00:18:56.740
+Roger Vilardaga: understanding what's the true effect of a digital intervention, that's where I think it might be good to have precision in future trials.
+
+109
+00:18:57.230 --> 00:19:09.810
+Jonathan Bricker: I completely agree with you, Roger, absolutely. And I think, I think a couple ways people can do that in their research, particularly people interested in digital interventions, is doing, perhaps, a random sample
+
+110
+00:19:10.040 --> 00:19:22.859
+Jonathan Bricker: Of everybody, or doing an experimental study with a small scale that's simply designed to create an adjustment metric, you know, a weighting metric for how would you… how would you adjust
+
+111
+00:19:22.910 --> 00:19:32.169
+Jonathan Bricker: It in a full sample, based on doing a more rigorous experiment, just focused on the question of biochemical verification.
+
+112
+00:19:32.400 --> 00:19:48.240
+Jonathan Bricker: But it's… it is a tricky one, because you've got to get people to complete it. You've got to get compliance. You've got to be sure it's them who's complying, and they have to trust to be willing to do this, because they're… they may have skepticism. What are you going to do with my…
+
+113
+00:19:48.240 --> 00:20:12.299
+Jonathan Bricker: saliva, or my, you know, whatever sample you're… expired carbon monoxide. So those are… those are tricky issues, to… to work out, and I think it's… there's a… there's an emerging literature on it, and you… I would encourage people to take a look at the paper we published last year on this very issue where we were doing qualitative research to learn what are the barriers to providing this data.
+
+114
+00:20:12.300 --> 00:20:18.090
+Jonathan Bricker: Because I think it comes… it's not just… you know, the ultimate goal is precision, but there's a really…
+
+115
+00:20:18.090 --> 00:20:30.949
+Jonathan Bricker: granular question of how do you get people to be willing to do it in the first place? And there, I think there's a value in doing small, qualitative research, and ours is an example of that.
+
+116
+00:20:31.560 --> 00:20:45.580
+Roger Vilardaga: Yeah, and I just want to add that it's definitely feasible, and at scale, we've demonstrated that in our work, you know, using a simple Zoom meeting where, you know, participants keep their own saliva samples. They don't have to ship anything.
+
+117
+00:20:45.720 --> 00:20:55.779
+Roger Vilardaga: Yes, it's more costly in terms of, procedurally, you can randomize less people at once, you know, and, but it's… it's feasible.
+
+118
+00:20:56.030 --> 00:20:58.999
+Roger Vilardaga: And possible to do it in remote studies.
+
+119
+00:21:00.490 --> 00:21:18.580
+Jamie Hartmann-Boyce: Thank you. And we have one more question that's coming through the Q&A, which I'll ask, and then we'll move on to our next section. So, we have a comment, I'm not sure that I see standard evidence-based cessation strategies as avoidance. That's one small strategy, especially in the first weeks, avoiding parties, alcohol, other people who are smoking in the moment.
+
+120
+00:21:18.580 --> 00:21:32.329
+Jamie Hartmann-Boyce: Usually, participants are taught to recognize their thoughts and feelings and develop a toolbox of strategies to stay smoke-free. This is true to CBD principles and provides folks with a variety of actions, thoughts, and behaviors that they can employ to remain smoke-free.
+
+121
+00:21:32.580 --> 00:21:33.989
+Jamie Hartmann-Boyce: Do you have any comments on that?
+
+122
+00:21:33.990 --> 00:21:48.680
+Jonathan Bricker: Yeah, so I think the principle similarity is an internal… you have to become internally aware. You can't know what to do with a thought or a sensation if you don't know you're having them. And I think that's where both treatments are similar.
+
+123
+00:21:48.890 --> 00:22:07.650
+Jonathan Bricker: I think what they do depart, and we've seen this pretty… was we look at standardized treatment manuals, like, what are published guidelines, is that they're a hodgepodge of different tools and strategies. They're not even as… I wouldn't even… they're not nearly as rigorous as what you would see if you read a cognitive
+
+124
+00:22:07.650 --> 00:22:15.060
+Jonathan Bricker: Therapy for depression manual, or a kind of behavioral therapy or exposure therapy for assessive compulsive Disorder.
+
+125
+00:22:15.200 --> 00:22:26.159
+Jonathan Bricker: In the smoking station literature, what's called CBT, or qualifies as CBT, is just a laundry list of different tools and strategies that have no theoretical coherence.
+
+126
+00:22:26.280 --> 00:22:32.169
+Jonathan Bricker: And then we found that pretty consistently. And ultimately.
+
+127
+00:22:32.490 --> 00:22:37.129
+Jonathan Bricker: What's not framed in those is, how do we allow
+
+128
+00:22:37.760 --> 00:22:41.150
+Jonathan Bricker: How do we allow you to have this and ride through it?
+
+129
+00:22:41.480 --> 00:22:53.340
+Jonathan Bricker: And so you might, you know, see the topography of what they're suggesting is, oh, that looks like that could be acceptance. But the intention, I think, is principally different.
+
+130
+00:22:53.340 --> 00:23:06.179
+Jonathan Bricker: And that is, in an ACT approach, it's very clear, it is laid out, and it is just… it is, like, very explicit throughout. We are all about allowing you to have this, and letting you
+
+131
+00:23:06.410 --> 00:23:15.709
+Jonathan Bricker: experience this internal experience, because it is… it's just part of… from an act perspective, just part of being a human being. You're going to have these… these internal events.
+
+132
+00:23:16.430 --> 00:23:22.040
+Jonathan Bricker: I want to be able to keep going to show you… to answer some of the questions that have come up, because they're great questions.
+
+133
+00:23:23.090 --> 00:23:33.169
+Jonathan Bricker: Okay, so the second part I want to talk about is who. You know, so I did this… we did this study on general population, I can quit.
+
+134
+00:23:33.350 --> 00:23:41.870
+Jonathan Bricker: It's, you know, that's out there, and now it's, okay, well, who can we reach that's disproportionately affected?
+
+135
+00:23:41.960 --> 00:23:58.580
+Jonathan Bricker: So we… because it was such a large trial, we were able to learn a lot from this study. So we've… there are 5 groups, disparity groups, I want to focus on. People with low income, Black adults, American Indian and Alaska Natives, Hispanic and Latinx adults.
+
+136
+00:23:58.930 --> 00:24:01.910
+Jonathan Bricker: And also, people with mental disorders.
+
+137
+00:24:02.120 --> 00:24:06.540
+Jonathan Bricker: So, these are subgroup analyses from the I Can Quit study.
+
+138
+00:24:06.790 --> 00:24:14.539
+Jonathan Bricker: Quickly, we see a 27% quit rate and I can quit versus 20% in Quit Guide among low-income adults.
+
+139
+00:24:15.160 --> 00:24:22.919
+Jonathan Bricker: We published a study showing 28% success rate in I Can Quit versus 20% in QuitKind.
+
+140
+00:24:23.230 --> 00:24:32.450
+Jonathan Bricker: We found 30% success rate in I Can Quit among American Indian and Alaska Natives versus 18% in Quit Guide.
+
+141
+00:24:32.850 --> 00:24:36.130
+Jonathan Bricker: This one, there's some uncertainty of the estimate.
+
+142
+00:24:36.360 --> 00:24:45.579
+Jonathan Bricker: We're among Hispanic and Latinx adults, 34% quit rate, I can quit, 20% in quit guide.
+
+143
+00:24:46.310 --> 00:24:51.440
+Jonathan Bricker: And finally, among adults with mental disorders, those principally people with major depression.
+
+144
+00:24:51.800 --> 00:24:56.290
+Jonathan Bricker: 24% quit rate and I can quit versus 20% in Quit Guide.
+
+145
+00:24:56.790 --> 00:25:05.900
+Jonathan Bricker: So, a forest plot, summarizing this, shows we see the pattern, the direction of the effect is consistent across groups.
+
+146
+00:25:06.480 --> 00:25:14.690
+Jonathan Bricker: It overlaps with one for American Indian and Alaska Natives, but the others, you'll see, it favors the I Can Quit program.
+
+147
+00:25:14.870 --> 00:25:27.019
+Jonathan Bricker: So, the value of this is it allows us to see, well, could it be valuable to do tailored interventions developed especially for these populations, because we're seeing promise
+
+148
+00:25:27.150 --> 00:25:37.969
+Jonathan Bricker: And I can quit in the sample overall for a non-tailored intervention. So I Can Quit wasn't tailored for these, high-risk, disproportionate populations.
+
+149
+00:25:38.460 --> 00:25:45.120
+Jonathan Bricker: And I think the thing to see is that, we want to see who's reached, who can access these treatments.
+
+150
+00:25:45.280 --> 00:25:48.759
+Jonathan Bricker: Might dissemination reduce these disparities?
+
+151
+00:25:49.230 --> 00:26:01.640
+Jonathan Bricker: And on the left side, you see essentially a summary of what I just mentioned. So, we want to look at how do we… how do we improve population-level equity, which means reach, means uptake, and sustained cessation.
+
+152
+00:26:02.300 --> 00:26:11.280
+Jonathan Bricker: So, I want to just walk through a couple of examples of that. The first one is a trial that's going on right now. This is the Indigiquit study.
+
+153
+00:26:11.420 --> 00:26:24.180
+Jonathan Bricker: The Indigo Quit study, is a study designed to take from these promising subgroup findings in American Natives and Alaska Natives, and adapt the I Can Quit intervention for that population.
+
+154
+00:26:24.650 --> 00:26:39.599
+Jonathan Bricker: And what you see here is I can quit evolving. And it evolved through a process, about a year and a half process, where we convened, a wonderful group of community advisory board members, we have about 20, who are.
+
+155
+00:26:39.600 --> 00:26:48.290
+Jonathan Bricker: a combination of Native elders, they are Native community advocates, they're Native physicians.
+
+156
+00:26:48.310 --> 00:27:02.060
+Jonathan Bricker: collaborators, most notably, my collaborator and my office next-door neighbor, Dr. Lonnie Nelson, as well as, Patricia Ness Henderson, who
+
+157
+00:27:02.590 --> 00:27:03.420
+Jonathan Bricker: are…
+
+158
+00:27:03.580 --> 00:27:13.339
+Jonathan Bricker: from Native communities, so who are actually tribal members, who are devoted to addressing health disparities within their communities.
+
+159
+00:27:13.800 --> 00:27:29.629
+Jonathan Bricker: And so, this community advisory board and investigators work together to iterate on developing this app into one that is designed for Indigenous communities. And if you're going to do work with a population
+
+160
+00:27:29.920 --> 00:27:32.359
+Jonathan Bricker: Especially the population disparities.
+
+161
+00:27:32.400 --> 00:27:48.999
+Jonathan Bricker: you really should work with the Community Advisory Board from inception of a study and throughout. And with our board, we conducted interviews of former study participants in the I Can Quit study who were American Indian, Alaska Native.
+
+162
+00:27:49.000 --> 00:27:57.839
+Jonathan Bricker: I thank the Snoqualmie Tribe for their donation to us, for conducting that work and recruiting, study participants who are American Indian and Alaska Native.
+
+163
+00:27:57.960 --> 00:28:10.520
+Jonathan Bricker: Each arrow represents an evolution, or an iteration. So the next arrow, we led us to develop prototypes of the program that were tested with four Americans, Alaska Natives, who wanted to quit smoking.
+
+164
+00:28:10.690 --> 00:28:19.829
+Jonathan Bricker: And then that iteration led to a beta, which led to… which was a 6-day diary study, so using the program, for 6 days.
+
+165
+00:28:20.180 --> 00:28:24.719
+Jonathan Bricker: And that was, with a population of 7 American Indian and Alaska Natives.
+
+166
+00:28:25.040 --> 00:28:33.559
+Jonathan Bricker: The key refinements, and you can find this paper published this year in JMIR, Formative Research, describes our entire process
+
+167
+00:28:33.660 --> 00:28:46.660
+Jonathan Bricker: of… of community-centered, participatory research adaptation is… is development of Native stories and imagery are really important throughout the program.
+
+168
+00:28:46.690 --> 00:29:00.540
+Jonathan Bricker: The value of honoring the earth was an important value we needed to include, and then the critical distinction between ceremonial tobacco use and commercial tobacco use. So we're actually encouraging ceremonial tobacco use.
+
+169
+00:29:00.540 --> 00:29:06.910
+Jonathan Bricker: As a matter of cultural identity, and the program discourages, and of course is helping people quit.
+
+170
+00:29:07.190 --> 00:29:22.800
+Jonathan Bricker: commercial tobacco use. So that distinction matters among American Indians and Alaska Natives. You'll see the rendering of the woman on the right, that is Winona. She is a persona we developed
+
+171
+00:29:22.800 --> 00:29:32.889
+Jonathan Bricker: who is a, a tribal elder who is there to provide guidance and her wisdom, through the program. And so.
+
+172
+00:29:33.060 --> 00:29:36.049
+Jonathan Bricker: That's, that's how we personified the program.
+
+173
+00:29:36.830 --> 00:29:48.470
+Jonathan Bricker: The, the intervention is now being tested at a randomized trial, comparing it with Quick Guide. We are recruiting 776 American Indian and Alaska Natives who smoke commercial cigarettes.
+
+174
+00:29:48.610 --> 00:29:58.870
+Jonathan Bricker: Tribal dwelling and non-tribal dwelling American Natives, Alaska Natives. Same endpoint as we showed in the, I Can Quit trial, the 30-day abstinence at 12 months.
+
+175
+00:29:58.870 --> 00:30:14.640
+Jonathan Bricker: To date, we've had 712 enrolled in this trial. We will have results out in a year. We're excited to share those results with you all, and we will offer this program for free to anyone who wishes to use it.
+
+176
+00:30:15.810 --> 00:30:26.509
+Jonathan Bricker: The next study I want to talk about is the Desiree Act study. I'll be more brief with this, just for time. The Desiree Act is a study for Hispanic adults.
+
+177
+00:30:26.930 --> 00:30:39.789
+Jonathan Bricker: And it is offered in Spanish and in English, and again, similar to what we do with IndigiQuit, we convened a community advisory board. This community advisory board was of 20, Hispanic adults.
+
+178
+00:30:39.790 --> 00:30:49.439
+Jonathan Bricker: Who our ancestry is… whose ancestry is, Latin American, from Spain, from Puerto Rico.
+
+179
+00:30:49.450 --> 00:30:59.399
+Jonathan Bricker: And they also represent all, all backgrounds. So we have people who are former study participants, who are Hispanic.
+
+180
+00:30:59.400 --> 00:31:12.630
+Jonathan Bricker: We have people who are physicians and healthcare advocates for the Hispanic community. We have tobacco cessation specialists who are Hispanic and work with Hispanic adults in quitting smoking. And of course,
+
+181
+00:31:12.800 --> 00:31:23.790
+Jonathan Bricker: our co-investigators, most notably, my collaborator, Margarita Santiago-Torres, and who have been together
+
+182
+00:31:23.860 --> 00:31:33.319
+Jonathan Bricker: we work together to iterate. Again, adapt, I can quit for Hispanic adults for smoking cessation. This is a bilingual app.
+
+183
+00:31:33.330 --> 00:31:46.079
+Jonathan Bricker: It is now out for testing. We're randomizing adults as we speak. So far, we've enrolled 37, and we just started enrolling about 10 days ago. The scientific question of this study is.
+
+184
+00:31:46.520 --> 00:31:54.970
+Jonathan Bricker: does adding… combination NRT. So, patch and gum, if you mail it, is that going to have a benefit
+
+185
+00:31:55.240 --> 00:32:00.690
+Jonathan Bricker: over and above having the Desiree Act app intervention by itself.
+
+186
+00:32:00.940 --> 00:32:09.970
+Jonathan Bricker: So, and that's a question of efficacy, it's also a question of cost efficacy. So, there's a cost in mailing NRT,
+
+187
+00:32:10.490 --> 00:32:13.729
+Jonathan Bricker: procuring the NRT, administering the NRT,
+
+188
+00:32:13.970 --> 00:32:26.959
+Jonathan Bricker: is it… and payers may decide… want to decide, what's the benefit of that? So there's going to be some incremental benefit, we may observe, and what's the cost of that? And so, it is a cost and a cost-benefit
+
+189
+00:32:27.180 --> 00:32:42.700
+Jonathan Bricker: study. It's also a study of looking at dissemination channels, what's the best way to disseminate this intervention. So that is, that's the CITIACT study, so it's an offshoot. So, you know, we talked a lot about the trial, and we're talking about the size of the ICANQUIT trial.
+
+190
+00:32:42.700 --> 00:32:56.630
+Jonathan Bricker: It's also these downstream consequences for helping us answer new questions about addressing disparities. That has been an important result of this trial since it was published in September of 2020.
+
+191
+00:32:57.090 --> 00:33:09.159
+Jonathan Bricker: The other offshoot is a study that has just been completed, and results will be out early next year in a major cancer journal, and that's the Quit to Heal Study. The Quit to Heal Study
+
+192
+00:33:09.490 --> 00:33:17.219
+Jonathan Bricker: It's a similar idea. We took I Can Quit, and we adapted it for cancer patients. And you might wonder, why'd you do that?
+
+193
+00:33:17.280 --> 00:33:30.380
+Jonathan Bricker: Well, that's because imagine that you have been smoking most of your adult life, and you've developed cancer in your 40s, 50s, or 60s. How does that feel? Incredible shame.
+
+194
+00:33:30.510 --> 00:33:41.629
+Jonathan Bricker: An incredible sense of stigma of other people knowing that you have cancer, and you smoke cigarettes, and have been doing so maybe since you were a teenager.
+
+195
+00:33:41.660 --> 00:33:54.930
+Jonathan Bricker: So those are critical emotional barriers to quitting smoking for people who have cancer, and they're a barrier to getting access to treatment, which is why we focus on a digital intervention, because
+
+196
+00:33:54.980 --> 00:34:05.240
+Jonathan Bricker: The uptake… the uptake of interventions for quitting smoking among cancer patients is quite low, even when they are proactively delivered.
+
+197
+00:34:05.300 --> 00:34:07.499
+Jonathan Bricker: I wanna,
+
+198
+00:34:07.770 --> 00:34:21.239
+Jonathan Bricker: I want to thank my colleague Jamie Ostroff for being an incredible partner and advocate for this study throughout. Jamie has been conducting research on smoking cessation for cancer patients her entire career.
+
+199
+00:34:21.239 --> 00:34:37.329
+Jonathan Bricker: So she's been an absolutely fantastic collaborator, and has been part of this process since the inception of this app. So we developed the app for cancer patients. It's the only app we know of that's developed for cancer patients for quitting smoking.
+
+200
+00:34:37.330 --> 00:34:56.989
+Jonathan Bricker: And the way we addressed it is we have addressed these barriers with self-compassion, AIC skills for coping with distress, not just distress, related to smoking, but also for cancer treatment, and then to learn about what is the benefit of quitting smoking when you have cancer. So, like, wound healing, or preventing recurrence of cancer.
+
+201
+00:34:57.320 --> 00:35:00.179
+Jonathan Bricker: Or improving your quality of life.
+
+202
+00:35:00.530 --> 00:35:12.639
+Jonathan Bricker: Here are the results of that trial, 6-month results. We see a 28% quit rate in Quit to heal versus 19.7% in Quit Guide. This is significant for 7-day abstinence.
+
+203
+00:35:12.640 --> 00:35:23.189
+Jonathan Bricker: It's encouraging, but not significant, for 30-day absence, so no smoking at all last 30 days at a 6-month follow-up, 19.9% versus 15.5%.
+
+204
+00:35:23.520 --> 00:35:28.409
+Jonathan Bricker: for quit guides. So we see 7-day point prevalence does favor Quit to heal.
+
+205
+00:35:28.850 --> 00:35:30.809
+Jonathan Bricker: So, I've covered…
+
+206
+00:35:31.180 --> 00:35:35.800
+Jonathan Bricker: several disparities populations, so again, I think this is a good place to take a breath.
+
+207
+00:35:36.100 --> 00:35:39.730
+Jonathan Bricker: And open this up, I'll stop here.
+
+208
+00:35:41.320 --> 00:35:46.989
+Jamie Hartmann-Boyce: This is so impressive. I'm amazed by the productivity of your team, and I'm so happy you're.
+
+209
+00:35:46.990 --> 00:35:47.569
+Jonathan Bricker: Thank you very much.
+
+210
+00:35:47.570 --> 00:35:52.100
+Jamie Hartmann-Boyce: Dr. Vilardaga, would you like to add anything at this point?
+
+211
+00:35:52.460 --> 00:35:57.789
+Roger Vilardaga: Yeah, I think the, you understated a little bit how…
+
+212
+00:35:58.670 --> 00:36:04.199
+Roger Vilardaga: how critically impacted by tobacco is the Native American population.
+
+213
+00:36:04.450 --> 00:36:11.110
+Roger Vilardaga: I think it's remarkable that, you know, I think it's great that he really developed an intervention with this group.
+
+214
+00:36:11.380 --> 00:36:17.360
+Roger Vilardaga: Because it's probably one of the primary groups in the country that smokes the most.
+
+215
+00:36:17.500 --> 00:36:22.019
+Roger Vilardaga: And I've been really, really impacted by, by this, by this problem.
+
+216
+00:36:22.150 --> 00:36:26.120
+Roger Vilardaga: So… the…
+
+217
+00:36:26.410 --> 00:36:40.280
+Roger Vilardaga: I think one… one kind of reflection about the designs that you just, you know, laid out, and, great results, great adaptations, this is all fantastic. One… one…
+
+218
+00:36:40.710 --> 00:36:46.519
+Roger Vilardaga: One kind of reflection is that a lot of your competitors are digital competitors.
+
+219
+00:36:46.690 --> 00:36:56.449
+Roger Vilardaga: And I think that's something that we as researchers and scientists, we love that, right? We like rigor, we like, you know, strong internal validity.
+
+220
+00:36:57.090 --> 00:37:02.240
+Roger Vilardaga: But when it comes to, kind of, making an impact in…
+
+221
+00:37:03.110 --> 00:37:11.269
+Roger Vilardaga: in the real world, in clinical settings, you know, a clinician trying to adopt, decide whether they're going to use an app or something else.
+
+222
+00:37:11.740 --> 00:37:15.249
+Roger Vilardaga: They need to have competitors that are more meaningful to them.
+
+223
+00:37:15.720 --> 00:37:18.329
+Roger Vilardaga: And so, comparing app to app.
+
+224
+00:37:18.440 --> 00:37:22.559
+Roger Vilardaga: It just definitely brings the internal validity up.
+
+225
+00:37:23.030 --> 00:37:27.050
+Roger Vilardaga: But from, from,
+
+226
+00:37:28.340 --> 00:37:33.149
+Roger Vilardaga: In a real-world setting, a clinician trying to decide whether you're using an app or not.
+
+227
+00:37:33.300 --> 00:37:38.229
+Roger Vilardaga: May want to have a comparator that is known to him or her.
+
+228
+00:37:38.670 --> 00:37:58.599
+Roger Vilardaga: And so that's kind of, I thought I have, right? Think about a clinical setting, a clinic is trying to adopt, you know, an application, you know, to replace in-person smoking cessation, or group coaching, or group counseling, and so on.
+
+229
+00:37:59.410 --> 00:38:06.210
+Roger Vilardaga: So, the designs that you have, have rigor, But I wonder if they…
+
+230
+00:38:06.350 --> 00:38:14.490
+Roger Vilardaga: The results of those trials may bring the same type of excitement and meaningful, actionable
+
+231
+00:38:14.770 --> 00:38:31.619
+Roger Vilardaga: you know, steps for a clinic to take, because the comparator is something that's not even applied, it's not even implemented. There's… no one's implementing clinic, digital interventions in the real world at this point. It's happening in some places and starting to happen, but
+
+232
+00:38:31.890 --> 00:38:34.260
+Roger Vilardaga: I'm thinking about,
+
+233
+00:38:34.550 --> 00:38:45.000
+Roger Vilardaga: you know, a clinic anywhere in the country where they barely can provide any smoking cessation treatment because they don't have counselors, expensive.
+
+234
+00:38:45.220 --> 00:38:53.190
+Roger Vilardaga: The results of your trials may not be as meaningful as a trial that used a comparator that is known to them.
+
+235
+00:38:54.760 --> 00:38:56.780
+Roger Vilardaga: I wonder if you have any thoughts on that.
+
+236
+00:38:56.780 --> 00:38:59.350
+Jonathan Bricker: Yeah, that's a great question, Roger.
+
+237
+00:38:59.720 --> 00:39:02.539
+Jonathan Bricker: I think there's two issues. One is,
+
+238
+00:39:03.180 --> 00:39:08.500
+Jonathan Bricker: You know, we have a number of clinics reach out to us wanting to adopt our intervention.
+
+239
+00:39:09.020 --> 00:39:15.469
+Jonathan Bricker: And often, their concern isn't… Is it better than what they offer now?
+
+240
+00:39:15.600 --> 00:39:20.180
+Jonathan Bricker: It's about the fact that it's free, and it's efficacious.
+
+241
+00:39:20.420 --> 00:39:38.099
+Jonathan Bricker: They… they often are in situations where they have low resources. So they, as you say, they can't really afford to keep offering, employing tobacco treatment specialists, because it's just not a way… they don't have a way to get reimbursed, or they don't have a way to continue getting that funded.
+
+242
+00:39:38.130 --> 00:39:41.200
+Jonathan Bricker: And so they're… they're often seeing this as.
+
+243
+00:39:41.640 --> 00:39:59.090
+Jonathan Bricker: a much more convenient way to adopt an intervention. And what they're… what they will look at is they look at efficacy data, but they… they usually, haven't expressed the concern of how is this going to be better than a treatment that we wouldn't be able to afford to offer in the first place.
+
+244
+00:39:59.190 --> 00:40:07.970
+Jonathan Bricker: I think the other thing is that the reason why… the principal reason why we do digital comparison is because
+
+245
+00:40:08.240 --> 00:40:18.259
+Jonathan Bricker: I think we're looking at us from a really different lens, maybe, than you are, and that is, we're looking at, where do people go for smoking cessation advice?
+
+246
+00:40:18.630 --> 00:40:35.699
+Jonathan Bricker: And unfortunately, they don't often go to clinics, because clinics aren't the major providers of cessation anymore. Most people go online, and they're looking for advice online, they want to download an app. How do they select among what's out there?
+
+247
+00:40:35.810 --> 00:40:49.089
+Jonathan Bricker: And by being the only one that's actually shown to work efficaciously, that is the kind of, factor that's going to work more in the favor of the typical user, where
+
+248
+00:40:49.290 --> 00:40:51.940
+Jonathan Bricker: You can reach hundreds of thousands of people.
+
+249
+00:40:51.990 --> 00:41:10.699
+Jonathan Bricker: As opposed to a much smaller fraction of people who actually are engaged in clinic care, getting treatment, and has qualified personnel in that clinic to provide treatment. So it's just a different lens. We take a public health lens as opposed to looking at specific clinics.
+
+250
+00:41:12.130 --> 00:41:12.920
+Roger Vilardaga: Yeah.
+
+251
+00:41:13.290 --> 00:41:20.590
+Roger Vilardaga: Yeah, I see… I see what you mean. I think that kind of, takes me to the next question. I'm just gonna go ahead with that.
+
+252
+00:41:20.790 --> 00:41:29.789
+Roger Vilardaga: And so… So you brought up some kind of potential barriers to adoption, right?
+
+253
+00:41:30.320 --> 00:41:34.009
+Roger Vilardaga: Now, do we have rigorous evidence of those bears?
+
+254
+00:41:34.680 --> 00:41:45.310
+Roger Vilardaga: And I think that's… that's kind of my… my question, you know, what… what… what are the things that get in the way between efficacy and widespread dissemination of smoking cessation treatment?
+
+255
+00:41:45.850 --> 00:41:52.469
+Roger Vilardaga: And… and I think, we need better designs to really understand implementation, barriers.
+
+256
+00:41:52.570 --> 00:41:59.019
+Roger Vilardaga: And so some of the studies are great. We need to have the efficacy base, you know, that's… that's… we need it.
+
+257
+00:41:59.360 --> 00:42:02.950
+Roger Vilardaga: But to really move from…
+
+258
+00:42:03.420 --> 00:42:09.010
+Roger Vilardaga: Efficacy to scale and dissemination and implementation.
+
+259
+00:42:09.590 --> 00:42:24.590
+Roger Vilardaga: I wonder if we need to rigorously examine those questions that you just raised as options, but the potential concerns that clinics and clinic directors and users themselves have, you know. So…
+
+260
+00:42:25.120 --> 00:42:43.960
+Roger Vilardaga: Are people discussing their smoking cessation intention with their primary care provider more than checking online? I don't know. I mean, that's… that's a potential, but then maybe, maybe more people are looking for apps. I'm not sure if that's necessarily true. Do we have the data to demonstrate that?
+
+261
+00:42:43.990 --> 00:42:48.229
+Roger Vilardaga: And so I think that's kind of my… my next comment, you know?
+
+262
+00:42:48.640 --> 00:43:00.119
+Roger Vilardaga: what do you think, what kind of the methodologies you think might be needed to actually examine those questions more rigorously? You know, what are the actual barriers that get in the way between
+
+263
+00:43:00.150 --> 00:43:13.480
+Roger Vilardaga: Having efficacy… efficacious treatments for, you know, using digital interventions, and actual adoption by real-world settings. And what would be the best, strategies to move in that direction?
+
+264
+00:43:14.170 --> 00:43:15.900
+Jonathan Bricker: Yeah, that's another great question.
+
+265
+00:43:16.200 --> 00:43:23.140
+Jonathan Bricker: Part 3 of the talk will get into dissemination implementation, so I'll talk about how we're addressing it.
+
+266
+00:43:23.470 --> 00:43:27.209
+Jonathan Bricker: One piece of the answer to your question is,
+
+267
+00:43:27.350 --> 00:43:31.560
+Jonathan Bricker: All our current studies, so the study of,
+
+268
+00:43:31.620 --> 00:43:50.569
+Jonathan Bricker: We have two studies going on now with American Canadians, Alaska Natives, and one with Hispanic Adults at the City Act. All of them, an aim of that study is to interview these same stakeholders you're talking about, and asking about barriers and facilitators' implementation, and best channels for dissemination.
+
+269
+00:43:50.800 --> 00:44:08.290
+Jonathan Bricker: And all that really… you know, a lot of that is, is, is community-based participatory research, it's qualitative research, to learn about what are those, and that will guide us in terms of how we'll best disseminate this. So I could talk… I'll talk more about that in the next part.
+
+270
+00:44:10.230 --> 00:44:27.299
+Jamie Hartmann-Boyce: And I'll throw in one question from the audience. Audience members, please also keep your questions coming through the Q&A panel. If we don't have a chance to get to all of them, or you'd like to discuss with the speaker directly with mics enabled, you're very welcome to attend Top of the Tops immediately following this webinar. There's going to be a URL posted in the chat.
+
+271
+00:44:27.300 --> 00:44:40.289
+Jamie Hartmann-Boyce: So make sure you copy that if that's something you want to do. But we have both a question and a comment around older people, right? So specifically, I think, within your cancer patients,
+
+272
+00:44:41.270 --> 00:44:54.909
+Jamie Hartmann-Boyce: How are you helping or supporting older people who might not be as comfortable with digital apps? What's the age range in these trials? And how might you be dealing with differences in health and digital literacy?
+
+273
+00:44:55.440 --> 00:45:04.119
+Jonathan Bricker: So, this is a fantastic question. So, let me talk with the opposite side of it, and I want to get to the heart of that question.
+
+274
+00:45:04.230 --> 00:45:06.460
+Jonathan Bricker: I think…
+
+275
+00:45:06.820 --> 00:45:22.880
+Jonathan Bricker: it is a myth that an older person cannot benefit from a digital intervention. And we've, one of my former students, Diana Kwan, published a paper you can find, it was published several years ago, looking at older people's use
+
+276
+00:45:22.880 --> 00:45:31.970
+Jonathan Bricker: of our WebQ web-based program for smoking citation. And we found… they found that the people who enrolled in that study were actually more engaged than younger people.
+
+277
+00:45:31.970 --> 00:45:48.870
+Jonathan Bricker: And they benefited just as much from the treatment as younger people. So I think we have to be careful not to assume that just because someone is older, they're not capable, or need help, or not able to benefit from the program. Because we're just… we just don't see that in our research.
+
+278
+00:45:48.870 --> 00:46:01.400
+Jonathan Bricker: And one of my Kaye mentees who's developed… whose research is on helping elderly, aged… aged people, aged people to use, digital interventions,
+
+279
+00:46:01.530 --> 00:46:05.660
+Jonathan Bricker: He's finding similar things in his work, in the nursing school.
+
+280
+00:46:05.790 --> 00:46:07.250
+Jonathan Bricker: Now.
+
+281
+00:46:07.360 --> 00:46:17.370
+Jonathan Bricker: for those who are having challenges, no matter what their age, that is… I think it's an area we should focus on, and certainly when we do
+
+282
+00:46:17.370 --> 00:46:31.590
+Jonathan Bricker: our diary studies and we do our qualitative research, we always, always make sure to include people who are over 65, so to learn about how they used it, and learn about how do we improve
+
+283
+00:46:31.610 --> 00:46:42.200
+Jonathan Bricker: Navigability, readability, graphics, and etc, so that it… they can use it just as well as anybody else can use it.
+
+284
+00:46:42.200 --> 00:46:51.809
+Jonathan Bricker: And I think it could be its own research program and its own area… its own grant, really, to focus on adaptation to older populations.
+
+285
+00:46:51.810 --> 00:46:59.819
+Jonathan Bricker: So, so I think… I just want to say there's two sides to this, and I think that that side of it that's looking at barriers.
+
+286
+00:46:59.910 --> 00:47:17.149
+Jonathan Bricker: This should be a part of your program all along, from when you're designing to when you're testing. Anybody who has… anybody over 60 or 65 in their trials, please do subgroup analyses and publish them, so that we can all learn from that research, because there's not much being written on it.
+
+287
+00:47:18.160 --> 00:47:21.010
+Jamie Hartmann-Boyce: Thank you so much. I'm mindful of time, so I want you to go.
+
+288
+00:47:21.010 --> 00:47:21.350
+Jonathan Bricker: Okay.
+
+289
+00:47:21.350 --> 00:47:23.919
+Jamie Hartmann-Boyce: We'll move into your third session, but people, please do keep adding.
+
+290
+00:47:23.920 --> 00:47:24.270
+Jonathan Bricker: Hart.
+
+291
+00:47:24.270 --> 00:47:24.750
+Jamie Hartmann-Boyce: the Q&A.
+
+292
+00:47:25.050 --> 00:47:26.490
+Jonathan Bricker: And now to Part 3.
+
+293
+00:47:26.590 --> 00:47:31.610
+Jonathan Bricker: Okay, so… and, I want to talk about…
+
+294
+00:47:31.750 --> 00:47:48.600
+Jonathan Bricker: what do we need for impact going forward? And this is partly for people who fund research, and it's for us to think about what are the areas we should be thinking about for future research. I think we need to continue focusing on engagement and mechanisms. I'll talk a little bit about that.
+
+295
+00:47:48.600 --> 00:48:00.260
+Jonathan Bricker: We need to look at… to the goal of improving benefit. We need more innovative programs, and see whether they actually offer a benefit, and I'll talk about conversational agents
+
+296
+00:48:00.260 --> 00:48:09.360
+Jonathan Bricker: AI agents, as an example. And then I think dissemination should be a part of this. How do people find them? How do they engage with these digital tools?
+
+297
+00:48:09.740 --> 00:48:24.660
+Jonathan Bricker: And I think each program, each area has a bottleneck that I think requires its own study. So, I want to talk about a couple papers we published recently. One is a paper where we looked at usage trajectories. So, we did a functional clustering analysis.
+
+298
+00:48:24.660 --> 00:48:43.340
+Jonathan Bricker: And we looked at usage trajectories of the I Can Quit program. And we looked at these usage trajectories over time, and we saw, how do people use these programs over time, so longitudinally, and then how does that map onto their quit rates? And we found about 57% of people use the program for about a week.
+
+299
+00:48:43.400 --> 00:48:45.800
+Jonathan Bricker: And they have 23% success rate.
+
+300
+00:48:46.250 --> 00:48:54.029
+Jonathan Bricker: We found another cluster of people that was 28% of a total sample who used the program for 4 weeks, and they had about a 30% quit rate.
+
+301
+00:48:54.460 --> 00:49:06.049
+Jonathan Bricker: And then we found people who used the program for 26 weeks, which is the length of time we collected that usage data, and that was about 14.6% of the sample, and they had 56%.
+
+302
+00:49:06.260 --> 00:49:09.909
+Jonathan Bricker: quit race. So what the question is, you know.
+
+303
+00:49:10.070 --> 00:49:24.360
+Jonathan Bricker: how is it possible… so we know greater engagement, we're seeing greater engagement leads to greater cessation, and we've… we've shown this in a prior study of our webquit analysis. We did a similar type of paper in 2018.
+
+304
+00:49:24.760 --> 00:49:43.650
+Jonathan Bricker: And the question is, why? And this gets to a question that Roger asked at the beginning, which was, what's going on? So what we did is we did what's called a serial mediation analysis. And in this case, we looked at, do you see greater engagement in the I Can Quit versus the Quit Guide program at 3 months?
+
+305
+00:49:43.710 --> 00:49:54.810
+Jonathan Bricker: And we do. We found that it was greater engagement, but that engagement led to utilization and a change, an improvement.
+
+306
+00:49:54.850 --> 00:50:11.680
+Jonathan Bricker: in theoretical processes. So what we found is that the people in the ACT treatment, when you had greater engagement, there was greater levels of acceptance of smoking cues, and that in turn led to higher levels of cessation. So you have
+
+307
+00:50:11.710 --> 00:50:19.820
+Jonathan Bricker: A program that improves engagement, and that engagement leads you to participate in these psychological tools.
+
+308
+00:50:19.820 --> 00:50:33.829
+Jonathan Bricker: And Roger also asked, well, do you see any change in the comparison arm? Well, we do, not nearly as much as we saw in the ACT arm. And so, that in turn leads to cessation. So, we need to think both
+
+309
+00:50:33.830 --> 00:50:47.430
+Jonathan Bricker: Mechanically, that is, how do we improve engagement, and conceptually, in terms of how do we move our hypothesized mechanisms, which in this case, in our studies, are act-based.
+
+310
+00:50:47.430 --> 00:50:54.689
+Jonathan Bricker: processes. So I think that's an area where we need to… to get focus now, is that we shouldn't just be, how do we improve
+
+311
+00:50:54.830 --> 00:51:00.150
+Jonathan Bricker: screen time, or engagement. How do we get engagement that's meaningful to our theory?
+
+312
+00:51:01.610 --> 00:51:21.300
+Jonathan Bricker: The other area I want to talk about is on, predicting dropout. So we did this really fun analyses where we looked at the area under the curve for four interventions. The I Can Quit, Quit Guide, Web Quit, it's a web-based program at Mason Act, and then the Smoke-Free program from NCI. And we said, can we…
+
+313
+00:51:21.400 --> 00:51:29.100
+Jonathan Bricker: Determine, based on the number of times someone uses the program, their respective program, in the first week.
+
+314
+00:51:29.240 --> 00:51:33.400
+Jonathan Bricker: Can we predict who's going to drop out over the next year?
+
+315
+00:51:33.500 --> 00:51:51.590
+Jonathan Bricker: And if they're going to drop out early. So, what we found is the first 4 days of use was a very powerful predictor of whether they were going to stick around the program later. Now, why does that matter? Well, it matters because you could develop tools that detect
+
+316
+00:51:51.820 --> 00:51:53.660
+Jonathan Bricker: Predictions for early dropout.
+
+317
+00:51:54.030 --> 00:52:09.380
+Jonathan Bricker: and offer some type of further intervention. It could be proactive outreach, it could be a tool within the program to improve engagement, and you could test that adaptively. So this opens the door to adaptive types of interventions.
+
+318
+00:52:09.380 --> 00:52:30.580
+Jonathan Bricker: like a MOST or a SMART design to be able to look at how do we further improve these digital tools, just focused on engagement alone. So, early use is, I think, a really powerful guide. This has been replicated by Amanda Graham's group at the Truth Initiative with their data, and they found the same thing about the first
+
+319
+00:52:30.580 --> 00:52:35.269
+Jonathan Bricker: 4 days of use, a really powerful, predictor of later dropout.
+
+320
+00:52:35.970 --> 00:52:43.870
+Jonathan Bricker: Now I want to talk about another potential direction, which is conversational chatbots or AI-based tools.
+
+321
+00:52:44.320 --> 00:52:52.000
+Jonathan Bricker: there's a lot I could cover just on this alone. I'm just going to talk mainly about a paper we published in 2024
+
+322
+00:52:52.390 --> 00:53:04.699
+Jonathan Bricker: of 11-step user-centered design approach that we used over the course of 4 years. Essentially, in a nutshell, we work on how do we turn
+
+323
+00:53:04.840 --> 00:53:08.240
+Jonathan Bricker: the conversational agent into an act-based
+
+324
+00:53:08.450 --> 00:53:15.210
+Jonathan Bricker: Coach. That gives people lessons relevant to quitting smoking, deals with urges and slips and ambivalence.
+
+325
+00:53:15.230 --> 00:53:19.109
+Jonathan Bricker: And then prototype that,
+
+326
+00:53:19.110 --> 00:53:31.830
+Jonathan Bricker: develop a persona of the program, of how it's going to relate to the user, do diary testing, and then iteratively develop that, and then test that. We test that in a pilot RCT. I'm going to show you the results of that in a moment.
+
+327
+00:53:31.830 --> 00:53:41.139
+Jonathan Bricker: Compared it to a program that talks at you. So you talk… you talk with a chatbot, a text messaging program that talks at you, sends you things.
+
+328
+00:53:41.140 --> 00:53:47.500
+Jonathan Bricker: You have a few opportunities to respond, but mainly it's talking at you versus talking with you.
+
+329
+00:53:47.540 --> 00:53:51.030
+Jonathan Bricker: And then we also did a delayed treatment comparison.
+
+330
+00:53:51.140 --> 00:54:08.909
+Jonathan Bricker: So, the basic point here is that if you want to fund the next generation, you should really focus on conducting user-centered design, iterative research early. I think AI agents have a lot of promise, and I'm going to tell you some more about that.
+
+331
+00:54:09.030 --> 00:54:28.710
+Jonathan Bricker: Here's what we found in that study. So, when you look at all participants randomized, we just did the 3-month follow-up, 96% retention. Similar quit rates in quit bot versus smoke-free text. If any of you think that just enrolling people in a study who want to quit smoking means they're going to quit smoking.
+
+332
+00:54:29.150 --> 00:54:32.030
+Jonathan Bricker: Put that idea to rest, because it's not true.
+
+333
+00:54:32.460 --> 00:54:40.440
+Jonathan Bricker: they get about the same quit rates as people who quit on their own. So, delayed treatment, 7%, success rates.
+
+334
+00:54:40.900 --> 00:55:00.739
+Jonathan Bricker: We did look at people who completed the QuitBot program versus Smoke Free Text, 63% success rate versus smoke-free text, but that's a completer's analysis, so it's not a… that's not a definitive, trial analysis. But it's… it's suggesting, what do you… it opens the question, well, what do you do to improve completion?
+
+335
+00:55:00.740 --> 00:55:03.450
+Jonathan Bricker: And that should be an important area to focus on.
+
+336
+00:55:03.900 --> 00:55:19.830
+Jonathan Bricker: I want to talk about, finally, our latest version of an AI program. So we've been iterating over the years. We've been doing AI research since 2018. This is a program for natives, so again.
+
+337
+00:55:20.390 --> 00:55:28.220
+Jonathan Bricker: If you're going to work with a special population, you need to collaborate with investigators who are from that population, advocate for that population.
+
+338
+00:55:28.220 --> 00:55:41.840
+Jonathan Bricker: And… and you need to include members of the population at all areas of the study, which is what we do here in the Native study. The Native study is 772 American Indians and Alaska Natives. We'll compare
+
+339
+00:55:41.840 --> 00:55:50.689
+Jonathan Bricker: the program to Smoke Free Text. We will have biochemical verified absence, so everything we just talked about, you know, 20 minutes ago, all of it applies here.
+
+340
+00:55:50.690 --> 00:56:10.149
+Jonathan Bricker: We're doing all those things, we're going to do biochemical testing, they do it remotely, they have a video, yadda yadda yadda, that we're now saying that should be the best thing we do. Well, we're going to see how well that actually works, but I, but I think it's certainly worth doing, and we should learn how well it works at scale.
+
+341
+00:56:10.150 --> 00:56:25.459
+Jonathan Bricker: We're doing community advisory board, work on this from the beginning, and data sovereignty is very important in doing this type of research. Anything you do with American Indians and Alaska Natives, you must have data sovereignty principles and practice.
+
+342
+00:56:25.610 --> 00:56:34.009
+Jonathan Bricker: I'm gonna just quickly show you what the app looks like in a, presentation.
+
+343
+00:56:34.590 --> 00:56:37.580
+Jonathan Bricker: Okay, there it goes. So this is 80 seconds.
+
+344
+00:56:38.970 --> 00:56:52.319
+Jonathan Bricker: This is an AI bot, uses a large language model. We… you're using culturally adapted language, it's tailored to the individual. This is a person saying they're struggling right now.
+
+345
+00:56:52.530 --> 00:57:10.050
+Jonathan Bricker: the bot is asking what's… what's the struggle? What's… what's getting in the way? Person says, I'm having an urge or a craving. There's a validation, and then goes into a really brief act tool, stop and breathe, allow your craving to come and go on its own.
+
+346
+00:57:10.530 --> 00:57:23.649
+Jonathan Bricker: So breathing can help let the urge pass. There's a quick audio that is from a native elder who walks through how to provide the tool, and then you can use the tool, refer to the tool, whatever you need.
+
+347
+00:57:23.900 --> 00:57:30.889
+Jonathan Bricker: And, then say, what did you notice when you tried this exercise? And…
+
+348
+00:57:31.690 --> 00:57:38.569
+Jonathan Bricker: And then a reflection on how cravings can come and go, like waves.
+
+349
+00:57:39.510 --> 00:57:47.980
+Jonathan Bricker: And then an offer to show progress, so showing how your progress in quitting smoking maps on to your plan for quitting smoking.
+
+350
+00:57:49.090 --> 00:57:55.680
+Jonathan Bricker: And then puts those together with, would you be willing to practice this tool I just showed you on letting your urges pass?
+
+351
+00:57:56.300 --> 00:58:03.229
+Jonathan Bricker: And then if anything shows up, just let me know. And it ends with a native expression as well.
+
+352
+00:58:04.290 --> 00:58:13.230
+Jonathan Bricker: So, finally, I want to talk about dissemination. I think there are a couple bottlenecks. We need to find out how to get them to be available.
+
+353
+00:58:13.230 --> 00:58:25.989
+Jonathan Bricker: To users in the app stores and through the government, through quidlines, through community partners. We need to optimize uptake and find out what's the best way to improve uptake, and we need to look at reach and engagement.
+
+354
+00:58:26.370 --> 00:58:39.769
+Jonathan Bricker: This is a study we did, that was in India. We took I Can Quit, we adapted it to the India population of people who smoke cigarettes. This is the cost per download.
+
+355
+00:58:39.770 --> 00:58:57.800
+Jonathan Bricker: of the program when we used different values as a motivator for downloading the app. So, there are different, themes of the ads that we used in an ad campaign, and you can see the most cost-effective was family, $4.83.
+
+356
+00:58:58.460 --> 00:59:13.540
+Jonathan Bricker: To date, I Can Quit has had 100,000 or more downloads. It is free to all Washington State residents. They can get it through the link provided below, tomorrowhealth.net, W-A-D-O-H. And then, to our knowledge.
+
+357
+00:59:13.540 --> 00:59:30.809
+Jonathan Bricker: The I Can Quit program is the only stand-alone smoking system app that's listed by the National Cancer Institute's Evidence-Based Cancer Control Program. Anyone can get it, and if you're interested in conducting research using it, please reach out to me. We're happy to make that possible.
+
+358
+00:59:31.040 --> 00:59:45.209
+Jonathan Bricker: I want to show you the downloads. We offer Quitbot for free, and have done so since early 2025. We've now had 350,000 downloads. We get 3,000 downloads a week.
+
+359
+00:59:45.210 --> 01:00:04.370
+Jonathan Bricker: And with our modest ad campaign, we get… it's about less now than 10% per download for the app. So, when you talk about, like, how do people choose, or how do you just reach people, I think we're seeing, from this perspective, that you're going to get a very vast
+
+360
+01:00:04.390 --> 01:00:16.789
+Jonathan Bricker: number of downloads, this way, through making it available for free on the program. So I… I encourage anyone, if you're thinking about… if you've developed an app, make it available for free, do not create barriers.
+
+361
+01:00:16.790 --> 01:00:27.609
+Jonathan Bricker: For people to get access to it, like prescriptions, or paywalls, or anything like that. I think that is… does not in the service of being able to make a public health resource
+
+362
+01:00:27.610 --> 01:00:34.290
+Jonathan Bricker: available, to make an impact. And, so this is free, and will always be free.
+
+363
+01:00:34.970 --> 01:00:50.399
+Jonathan Bricker: So, I think the priorities are we need to optimize therapy, we need to tailor tested treatments, we need to evaluate new technologies, and we need to make a look at population-level impact and make these programs available for free.
+
+364
+01:00:50.710 --> 01:00:56.450
+Jonathan Bricker: What are the answers? I think… what works? Well, so far, we're seeing I Can Quit works.
+
+365
+01:00:56.470 --> 01:01:12.429
+Jonathan Bricker: We want to see what else works. We want to know who benefits, such as underserved populations, and what should we fund. Better interventions, rigorous trials, and equitable dissemination. So we shouldn't just get more people to download apps, we should look at how to get sustained cessation.
+
+366
+01:01:12.530 --> 01:01:13.659
+Jonathan Bricker: Thank you so much.
+
+367
+01:01:14.060 --> 01:01:32.380
+Jamie Hartmann-Boyce: Thank you so much! So we are at time. This was so much food for thought. I am going to hand over to RMC, but before I do that, thank you for those who put questions in the chat. I'm sorry we didn't get to them, but they will be shared with Dr. Bricker after the presentation, and as you're about to hear, there's also an opportunity to join us at Top of the Tops.
+
+368
+01:01:35.030 --> 01:01:53.420
+Yoonseo Mok: We are out of time, however, if you still have burning questions or thoughts for Dr. Jonathan Bricker, you can join us for Top of the Tops, an interactive group discussion. To join, please copy the Zoom meeting room URL posted in the chat, and switch rooms with us once this infant concludes.
+
+369
+01:01:53.420 --> 01:02:06.949
+Yoonseo Mok: We will leave this webinar room open for an extra minute after, the end to give everyone a chance to copy the URL, which is bit.ly slash topsmeeting, all lowercase.
+
+370
+01:02:06.950 --> 01:02:16.579
+Yoonseo Mok: Thank you to our presenter, moderator, and discussant. Finally, thank you to the audience of 123 people for your participation. Have a tops-notch weekend.
+
