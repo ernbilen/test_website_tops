@@ -27,7 +27,6 @@ Jeffrey Drope, Johns Hopkins University \\
 Sherry Emery, University of Chicago – NORC \\
 Michael Eriksen, Georgia State University \\
 Jean-François Etter, University of Geneva   \\
-Matthew Farrelly, Food and Drug Administration - Center for Tobacco Products  \\
 Geoffrey Fong, University of Waterloo \\
 Abigail Friedman, Yale University \\
 Maciej Goniewicz, Roswell Park Comprehensive Cancer Center \\
