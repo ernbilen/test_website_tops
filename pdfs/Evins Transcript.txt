@@ -1,0 +1,1042 @@
+WEBVTT
+
+1
+00:00:03.030 --> 00:00:16.850
+Yemisi Obasemo: Welcome to the Tobacco Online Policy Seminar TOPS. Thank you for joining us today. I'm Yemisi Obasemo. I'm a PhD student in epidemiology at University of California, Davis.
+
+2
+00:00:16.850 --> 00:00:34.699
+Yemisi Obasemo: Tufts is organized by Marc Pesko at University of Missouri, C. Shang at the Ohio State University, Jamie at Bonsai at University of Massachusetts, and Justin White at Boston University.
+
+3
+00:00:34.920 --> 00:00:51.430
+Yemisi Obasemo: The seminar we won't have out with questions from the moderator and discussants. The audience may post questions and comments in the Q&A panel, and the moderator will draw from those questions and comments in conversations with the presenter. Please review the guidelines
+
+4
+00:00:51.430 --> 00:01:01.290
+Yemisi Obasemo: On the TobaccoPolicy.org for assertable questions. And also, please keep the questions professional related to the research being discussed.
+
+5
+00:01:01.290 --> 00:01:21.269
+Yemisi Obasemo: Questions that meet the seminar series guidelines will be shared with the presenter afterward, even if they are not read aloud. Your questions are very much appreciated. The presentation is being video recorded and will be made available along with presentation slides on the top website at Tobacco policy.org.
+
+6
+00:01:21.320 --> 00:01:29.599
+Yemisi Obasemo: I will turn the presentation over to today's moderator, Justin White from Bonsai University, to introduce our speaker.
+
+7
+00:01:29.910 --> 00:01:43.359
+Justin White: Great, thanks. Today, we continue our winter season with a single paper presentation by Eden Evins entitled, Varennequin for Youth Nicotine Vaping Cessation, a Randomized Clinical Trial.
+
+8
+00:01:43.560 --> 00:01:56.929
+Justin White: Dr. Eden Evins is the Cox Family Professor of Psychiatry in the field of addiction medicine at Harvard Medical School, and founding director of the Center for Addiction Medicine of Massachusetts General Hospital, MGH.
+
+9
+00:01:56.960 --> 00:02:07.459
+Justin White: Dr. Evins' research interests include development of novel pharmacologic and behavioral treatments for nicotine dependence and cannabis dependence.
+
+10
+00:02:07.470 --> 00:02:24.239
+Justin White: for prevention of relapse to addictive disorders, and for prevention of progression of mental health disorders. She serves as director of a NIDA K-12 fellowship training program in addiction medicine, has authored over 250 articles.
+
+11
+00:02:24.240 --> 00:02:33.990
+Justin White: as one patent, has been cited over 17,000 times, has raised over $35 million in external funding, and is currently funded by grants from NIDA, NCI,
+
+12
+00:02:34.020 --> 00:02:40.629
+Justin White: NIMH and PCORI. She was named one of the top 100 most influential people
+
+13
+00:02:40.870 --> 00:02:46.449
+Justin White: in healthcare in 2026. Dr. Evans, thank you for presenting for us today.
+
+14
+00:02:47.310 --> 00:03:02.719
+Eden Evins: It's my pleasure. Thanks all for being here. Let me take a moment to find my slides. So, fantastic, thank you for that generous introduction, and I'm really delighted to be here, and I really especially look forward to your questions.
+
+15
+00:03:02.720 --> 00:03:08.300
+Eden Evins: as, as was said, this time, top 100 in Health was…
+
+16
+00:03:08.300 --> 00:03:32.340
+Eden Evins: because of this study, and because, essentially, the first big, nicotine vaping cessation study in kids, and kids who had never, smoked regularly. So I'll just get on with it. Let's see, it's not working. There we go. So, my disclosures, they asked me to put my grants from the last 10 years. I'm happy to send those to anybody who wants them, and to move on to the topic, which is.
+
+17
+00:03:32.340 --> 00:03:55.720
+Eden Evins: you know, vaping is clearly… nicotine vaping is less harmful than smoking. That's presumably why vapes were developed and why there's advocacy for their availability. But vapes are heavily marketed to youth, most of whom have never smoked. And as such, vaping has become the primary route to nicotine addiction in youth.
+
+18
+00:03:55.720 --> 00:04:18.289
+Eden Evins: So these are just a few numbers. You know, in high school students, sort of 70-75% of previously daily vapors remain daily nicotine users, at a subsequent time point survey, so similar to smoked tobacco. And this persistence obviously suggests that this is a use disorder, not just sort of experimentation.
+
+19
+00:04:18.290 --> 00:04:43.270
+Eden Evins: And vaping of nicotine is strongly associated with other substance use. So, high school students who vape nicotine have enormously greater odds of using cannabis or alcohol regularly versus those who don't vape nicotine. So they essentially go together. And so, you know, current daily vaping is the same as current daily smoking tobacco in terms of its association with
+
+20
+00:04:43.270 --> 00:05:05.739
+Eden Evins: odds of using other substances. Clearly, vaping's the most common route for cannabis use now in high schools. It's really accelerated in recent years. And in 2024, for the first time ever, beating out alcohol, vaped nicotine was the most initiated substance in the United States.
+
+21
+00:05:06.090 --> 00:05:31.049
+Eden Evins: And a couple years ago, I had a fantastic postdoc, Brendan Turvo-Clemons, who was really interested in the connection between substance use and psychiatric symptoms. And so we have this enormous school-wide survey here in Massachusetts of middle and high school kids, on their substance use and psychiatric symptoms. And, you know, we were all quite interested in cannabis at the time, and he came and he said, so he showed me these amazing data showing
+
+22
+00:05:31.050 --> 00:05:55.999
+Eden Evins: frequency of use of cannabis was dose-dependently associated with every psychiatric symptom measure we had. Suicidal thoughts, anxiety, depression, inattention, even psychotic-like experiences. And he's like, so, you know, this really looks almost causal. And I was like, okay, show me, show me nicotine and alcohol. And he came back, and it was exactly the same.
+
+23
+00:05:56.000 --> 00:06:11.179
+Eden Evins: So each individually, each substance was dose-dependently associated in these kids with, severity of psychiatric symptoms. So, you know, we're not looking at, essentially, a healthy lifestyle.
+
+24
+00:06:11.390 --> 00:06:29.009
+Eden Evins: And basically, few treatments have been tested. You know, there's a small trial of Renaquin, but it was in former smokers, and then there were a couple of nice studies of an app from the Truth Initiative. It was called
+
+25
+00:06:29.010 --> 00:06:54.000
+Eden Evins: TIQ, this is quitting, and now it's called the X app, which showed pretty, pretty strong effects. But other than that, there was nothing. And, you know, I've done a lot of work on pharmacotherapies and have really become convinced that for most people with psychiatric illness, pharmacotherapy is really needed to succeed… for most people to quit smoking. Behavioral treatments just have a low likelihood of working
+
+26
+00:06:54.000 --> 00:07:12.060
+Eden Evins: particularly in those with the most severe psychiatric illnesses. So I've got a lot of experience using Vernoclin and dual NRT in populations that people are worried about. And so I sort of thought, clearly, I was involved in the EGLES trial and thought that that demonstrated Vareniclin had
+
+27
+00:07:12.060 --> 00:07:22.500
+Eden Evins: really higher efficacy than… than… than other treatments. And so wanted to try the most, the most effective treatment in kids,
+
+28
+00:07:22.810 --> 00:07:46.169
+Eden Evins: And so, we wrote a grant and got it, and, and launched a treatment trial, and we, we aim to recruit adolescents from community settings, and adolescents from a brain standpoint, meaning up to age, sort of, 25, that's when, sort of, myelination and brain development is thought to be complete, and so that's really what I wanted.
+
+29
+00:07:46.170 --> 00:08:11.159
+Eden Evins: to study, who were addicted or, you know, had a, you know, pretty severe dependence on vapes, nicotine, and wanted to either reduce or quit. We didn't require people to want to quit to come into the trial. The goal was quitting, for us, that was our primary outcome measure, but people could come in if they just wanted to reduce and were willing to take a medication. And they had to have never been regular tobacco smokers.
+
+30
+00:08:11.160 --> 00:08:28.569
+Eden Evins: people had ever used, but nobody had ever used on a nearly daily basis who came in the study. But otherwise, we let anybody in. You know, comorbid drug use, comorbid substance use disorders, psychiatric disorders, psychiatric treatment, all of that was allowed.
+
+31
+00:08:28.930 --> 00:08:53.900
+Eden Evins: And so, just briefly, who came into the trial? We enrolled 300 people, and randomized 261, so, you know, 39 people weren't eligible. Once we brought them in, we had to consent people to do the full, eligibility screen. So, the consent, the screen, and of those screened people, 261 were randomized, and the mean age was 21.
+
+32
+00:08:55.220 --> 00:09:16.820
+Eden Evins: We had to get parental consent for anybody under age 18, and so that was a real deterrent to enrolling kids under 18. We even had some kids who were 17 who, when we told them that, they said to us that they'd call us back after their 18th birthday, and some did, so they wouldn't have to tell their parents that they were vaping and needing treatment.
+
+33
+00:09:17.840 --> 00:09:42.280
+Eden Evins: People were moderately to severely dependent with the, e-cigarettes dependence index of 12 to 13, which is right on the border between moderate to severe, dependence. Average tobacco use was 0 days per week, combusted, so cigarette use, but 8% had ever smoked, 100 cigarettes lifetime, so 21 people.
+
+34
+00:09:42.500 --> 00:10:03.780
+Eden Evins: 70% had cannabis use in the past 30 days, so it's really common. On average, less than 2 days per week. And two-thirds had a psychiatric diagnosis. Not all were treated for them, but nobody had an unstable psychiatric diagnosis.
+
+35
+00:10:06.100 --> 00:10:10.900
+Eden Evins: So… We had an over 50% budget cut.
+
+36
+00:10:11.120 --> 00:10:35.909
+Eden Evins: So, you know, and this was not a padded budget to start with. So they were going to not fund us and let, you know, the question from program staff was, well, can you do it for half the money? And, you know, I guess I'm kind of entrepreneurial. The only answer in my mind to that was yes. You know, I'd rather have half the money than no money to do the trial. So we took it on, but needed to make some changes.
+
+37
+00:10:35.910 --> 00:11:00.890
+Eden Evins: So, instead of having clinicians do the behavioral intervention, we trained our clinical research coordinators to do it. They all… they all had the Tobacco treatment specialist basic skills training out of the fabulous UMass program, and we gave them weekly supervision with a fantastic CBT psychologist. So they were well-trained and well-supported.
+
+38
+00:11:00.890 --> 00:11:14.320
+Eden Evins: well-trained, you know, they had basic skills training, but they were not clinicians. They were, they were college graduates, you know, doing work for a couple years for a letter of recommendation to med school or a PhD program.
+
+39
+00:11:14.590 --> 00:11:39.439
+Eden Evins: And we supplemented their, their weekly behavioral treatment with a short video that everybody saw, so they would watch it with their patient, to standardize the information we gave to patients, right? So it was about a… it was a short video, and then the whole behavioral intervention session was 20 to 25 minutes. So they were psycho-ed by the video.
+
+40
+00:11:39.440 --> 00:11:49.800
+Eden Evins: and then sort of CBT and motivational interviewing and support, by the, by the therapist. And the other thing that we did, because most,
+
+41
+00:11:49.870 --> 00:12:14.769
+Eden Evins: the med trials that have been done for smoking cessation in adolescents have had real difficulty with adherence. And one of our research coordinators, which is all… they're often our source for the best inspiration, when we talked about that, suggested that, you know, these kids are taking selfies all the time, let's pay them to take a selfie of themselves, taking their study med, which is what we did. So they got a dollar for every video they uploaded.
+
+42
+00:12:14.770 --> 00:12:29.359
+Eden Evins: taking their Vareniclin or placebo. And over half of doses were videoed, so we feel like that was a huge success, and it's been written up as Video Direct Observed therapy now, VDOT.
+
+43
+00:12:30.290 --> 00:12:52.210
+Eden Evins: And then the whole thing was able to be remote. And we did, to bio-verify self-reported abstinence, we mailed people cotinine tests, and they did them over Zoom. They would collect their saliva, and then do the dipstick and show us the color, of these semi-quantitative colorimetric assays for cotinine.
+
+44
+00:12:53.210 --> 00:12:56.060
+Eden Evins: And then the last thing…
+
+45
+00:12:57.080 --> 00:13:02.200
+Eden Evins: Oh, I guess this just, this just, summarizes that. So, consistent
+
+46
+00:13:02.200 --> 00:13:25.450
+Eden Evins: we called them near-peer interventionists. Their main goal was to develop a therapeutic alliance, brief sessions that could have been by phone, you know, in study hall at school or after school, so they could do them really anywhere, and we really worked with them to integrate their weekly meeting with their schedule so that we maximized their attendance.
+
+47
+00:13:25.450 --> 00:13:28.990
+Eden Evins: At, the behavioral interventions,
+
+48
+00:13:29.150 --> 00:13:33.809
+Eden Evins: So yeah, the intervention was often via their phone.
+
+49
+00:13:33.930 --> 00:13:43.279
+Eden Evins: Yeah, that's it. And then the main thing that we did… so the trial was supposed to be varenicline versus placebo added to behavioral treatment.
+
+50
+00:13:43.280 --> 00:14:06.730
+Eden Evins: And I got worried that, huh, these kids haven't been dependent for that long. Maybe the behavioral treatment's gonna work great, and we're not gonna show a difference. And so I unfunded, even though we had a 50% budget cut, I wanted to add a third arm, which was a randomized
+
+51
+00:14:06.730 --> 00:14:31.100
+Eden Evins: But, only partially, only, only blinded assessors, assignment to, texting support, with one of these apps that had been, had good, you know, there was a JAMA paper and, I think a JAMA internal medicine paper showing that it was effective. And so, so, so basically everybody across three arms would get,
+
+52
+00:14:31.770 --> 00:14:45.869
+Eden Evins: refer to the texting, app, Vaping Cessation Support, and then two arms would get behavioral treatment, and then there was one arm that got Vareniclin, and one arm that got,
+
+53
+00:14:46.250 --> 00:15:09.559
+Eden Evins: identical placebo. And this way, I thought, if there's a strong effect of the behavioral treatment, there's a chance that it would be, you know, to separate from the texting support, even if the Renaquin and placebo didn't make a difference. So we did that. And then our outcomes were just cotinine verified self-report of abstinence.
+
+54
+00:15:09.560 --> 00:15:24.710
+Eden Evins: So the primary outcome was continuous nicotine vaping abstinence for the last month of treatment, which meant they had self-report of 7 days of abstinence and a negative cotinine at week 9, 10, 11, and 12.
+
+55
+00:15:24.710 --> 00:15:48.919
+Eden Evins: So we did a timeline follow-back every day, and we had a daily survey of self-reported smoking, and then we did the saliva cotinine, the semi-quantitative. And we also looked at severity of addiction, by the ECDI scale. We wanted to see if that changed withdrawal symptoms by the Minnesota Nicotine Withdrawal Scale, and then craving specifically with the questionnaire of vaping craving.
+
+56
+00:15:49.200 --> 00:16:04.060
+Eden Evins: We wanted to look very carefully, specifically, at uptake of smoked tobacco, because I've had some people say, how dare you get people to quit vaping, because they're just going to start smoking, so we wanted to specifically look at that.
+
+57
+00:16:04.210 --> 00:16:29.070
+Eden Evins: And so we assessed that with the timeline follow-back. Did they substitute with combusted tobacco or with alcohol, cannabis, or other drugs? And then we looked at psychiatric symptoms, because I think we have to do that still, even though I think we've settled the question on the neuropsychiatric adverse events with Varenicline, that it's really no different to placebo. It's maybe different by psychiatric conditions, but not
+
+58
+00:16:29.070 --> 00:16:41.249
+Eden Evins: by a drug. So we did the MASQ for affective symptoms, and then the, the neuropsychiatric Adverse Events Inventory, which was the AE scale we used in the EGLES trial.
+
+59
+00:16:42.420 --> 00:17:04.520
+Eden Evins: So, I'm gonna just show you our consort diagram, which looks blurry to me. I hope it's not blurry for you, and then we'll take questions right after. So, I don't know if you can see my cursor, but again, 261 were randomized to one of three arms, one to one to one, either vernaclin plus behavioral therapy plus text messaging support.
+
+60
+00:17:04.520 --> 00:17:15.280
+Eden Evins: or behavioral therapy plus placebo and text messaging support, or text messaging support only. And across the three, the assessors were blinded.
+
+61
+00:17:15.280 --> 00:17:39.149
+Eden Evins: so blinded assessments across all three, and of course, drug and placebo were double-blind. And we had, 88 of those assigned… 100% of those assigned to Vernoclin completed the study. We lost one person right after randomization in the placebo arm, and, three… three during the treatment. So one lost a follow-up, and one we don't know why.
+
+62
+00:17:39.150 --> 00:17:45.970
+Eden Evins: So we lost 3 people in this arm, and we lost 1 person in the text messaging support, arm.
+
+63
+00:17:46.290 --> 00:17:52.480
+Eden Evins: Again, to week 24, we had everybody on Vareniclin, and
+
+64
+00:17:52.710 --> 00:18:10.139
+Eden Evins: we gained one person back. One of the lost to follow-up joined us again. It was really low burden to come back in, and we really emphasized, no matter what they were doing, we really wanted to hear from them. And then we included in the primary analysis everybody who was randomized.
+
+65
+00:18:10.370 --> 00:18:15.299
+Eden Evins: So I'm going to stop here for questions. Justin, do you want me to stop sharing for questions, or…
+
+66
+00:18:15.300 --> 00:18:27.590
+Justin White: You're welcome to keep them shared in case they need to be used. So, our discussant today is Dr. Suzanne Colby, Professor of behavioral and social sciences
+
+67
+00:18:27.590 --> 00:18:39.159
+Justin White: and Deputy Director of Brown University's Center for Alcohol and Addiction Studies. Suzanne has expertise in nicotine addiction and tobacco intervention in adolescents, so Suzanne,
+
+68
+00:18:39.160 --> 00:18:43.679
+Justin White: I will turn it over to you for any comments or questions you have at this stage.
+
+69
+00:18:44.390 --> 00:19:00.880
+Suzanne Colby: Okay, great. Thank you so much, and thanks a lot for the, invitation to do this today. I'm so happy to be here, and I want to start by just congratulating Eden and the entire investigative team for such a groundbreaking study, and so rigorously done.
+
+70
+00:19:01.020 --> 00:19:10.070
+Suzanne Colby: Extraordinary rates of retention, 97%, I think, and then, as you just mentioned, 100% in the verticlin condition. I mean, these…
+
+71
+00:19:10.340 --> 00:19:14.689
+Suzanne Colby: Are rates that you just don't see in trials in young people.
+
+72
+00:19:14.940 --> 00:19:20.360
+Suzanne Colby: So, it's a real advance in the field, and a pleasure to be here.
+
+73
+00:19:20.810 --> 00:19:40.249
+Suzanne Colby: I wanted to start with a question about the sample and inclusion and exclusion criteria, and it has to do with tobacco use. So, clearly it makes a lot of sense to focus on one particular, form of nicotine use, so nicotine vaping in this case.
+
+74
+00:19:40.310 --> 00:19:49.320
+Suzanne Colby: But we know that young people are multiple product users, and, you mentioned ruling out people who were current.
+
+75
+00:19:50.350 --> 00:20:02.900
+Suzanne Colby: cigarette smokers, or who had a history of ever regular cigarette smoking. But, I don't think the paper mentions anything about other forms of nicotine and tobacco use, and I was wondering if you had a sense of
+
+76
+00:20:03.320 --> 00:20:11.810
+Suzanne Colby: or had measured, other forms of use, particularly nicotine pouches, was the first thing that I thought of, but I'll stop and let you comment on that.
+
+77
+00:20:11.810 --> 00:20:30.789
+Eden Evins: So, pouches became a thing, partway through this trial. And, and so there were, there was, there weren't pouches when we started, or at least not, not, ubiquitous the way they have become. So we, we, we, we, we started,
+
+78
+00:20:30.790 --> 00:20:52.239
+Eden Evins: collecting those data, they're in the timeline follow-back. You know, we had a couple of people that occasionally would use a HUCA, you know, but they weren't using regularly. So we have those data. We haven't published them. The only data we've published on so far is the cannabis use, cannabis co-use. We've published a few months ago.
+
+79
+00:20:52.240 --> 00:20:52.760
+Suzanne Colby: Yeah.
+
+80
+00:20:52.760 --> 00:20:53.400
+Eden Evins: On that, yeah.
+
+81
+00:20:53.400 --> 00:20:54.560
+Suzanne Colby: Yeah.
+
+82
+00:20:54.690 --> 00:21:06.320
+Eden Evins: So, there was not a lot of what they call poly product use, poly Tobacco product use, on a regular basis, but there certainly was experimentation.
+
+83
+00:21:06.770 --> 00:21:13.270
+Suzanne Colby: Okay, and maybe lower rates of use than you might otherwise expect because you ruled out regular cigarette smoking.
+
+84
+00:21:13.270 --> 00:21:16.270
+Eden Evins: Okay, although we have a study now in
+
+85
+00:21:16.270 --> 00:21:37.020
+Eden Evins: 14 to 18-year-olds, it's a behavioral intervention, and, you know, we're allowing all non-combusted forms, you know, of use, and pouch use is very common, you know, but that's just, I think, just a secular trend, you know, pouches just weren't a consumer product when we started this study.
+
+86
+00:21:37.020 --> 00:21:37.549
+Eden Evins: It's a great question.
+
+87
+00:21:38.480 --> 00:21:40.679
+Suzanne Colby: And so…
+
+88
+00:21:40.710 --> 00:21:59.840
+Suzanne Colby: the age range of your current study leads me to another observation, because we've had this same challenge where we design trials for, like, 15, 16 to 25, and then end up getting 18 to 25. It's really hard to recruit younger people where you require parental
+
+89
+00:21:59.840 --> 00:22:07.769
+Suzanne Colby: consent, and I was just wondering if you had other thoughts about how to move the needle on really targeting people just as they're initiating use.
+
+90
+00:22:09.040 --> 00:22:32.280
+Eden Evins: Well, if it's just as they're initiating use, we may be able to get waiver of consent if they don't have… if they aren't, sort of, having addiction and withdrawal symptoms. So that's what we have. We have waiver of consent for our current behavioral intervention study, so they don't have to out themselves to their parents, but it's just a behavioral intervention, and we're trying to catch people early.
+
+91
+00:22:32.280 --> 00:22:57.229
+Eden Evins: The trouble with that trial, we were just looking at the numbers today at our noon meeting, the younger they are, the higher their ECDI scores are, which is just counterintuitive to me, except what we think we're seeing is the younger people come into the study, it just translates to a younger age of initiation, and the earlier they initiate, the higher their severity of
+
+92
+00:22:57.230 --> 00:22:59.719
+Eden Evins: dependence is, and so…
+
+93
+00:22:59.950 --> 00:23:05.250
+Eden Evins: I'm not sure they're gonna do well without a medicine, which gets you right back to needing parental consent.
+
+94
+00:23:05.640 --> 00:23:12.169
+Suzanne Colby: Yeah, a lot of complexities there. I'd like to dive into it more, but in the interest of time,
+
+95
+00:23:12.660 --> 00:23:19.050
+Suzanne Colby: it was… I was really taken… I'll just ask one more question at this point. I was really taken with the near-peer counselors.
+
+96
+00:23:19.050 --> 00:23:19.570
+Eden Evins: And so…
+
+97
+00:23:19.570 --> 00:23:23.290
+Suzanne Colby: So it was super interesting to hear that that was almost an expedient.
+
+98
+00:23:23.410 --> 00:23:30.470
+Suzanne Colby: You kind of backed into that decision, which is really, really fascinating.
+
+99
+00:23:31.370 --> 00:23:42.160
+Suzanne Colby: At the same time, it's a very clinically complex sample, lots of alcohol use, cannabis use, mental health diagnoses, mental health, psychotropic medication use.
+
+100
+00:23:42.310 --> 00:23:54.549
+Suzanne Colby: And I just wondered whether that juxtaposition created any issues for your near-peer counselors, because it's kind of a lot to manage, but it sounded like they had very close clinical supervision.
+
+101
+00:23:54.550 --> 00:24:06.890
+Eden Evins: They had fantastic supervision, and I think that's the key to translating this into the real world, quality, frequent, availability of supervision, yeah.
+
+102
+00:24:07.830 --> 00:24:08.370
+Suzanne Colby: Okay.
+
+103
+00:24:08.370 --> 00:24:17.890
+Eden Evins: And it was 100%, you know, born of necessity. I would not have done it. But in the end, I think that's partly why we had such good retention rates.
+
+104
+00:24:18.410 --> 00:24:31.699
+Suzanne Colby: Yeah, I wondered about that, too, because they're, you know, they're young and they're relatable to the participants. I wondered whether, beyond having near-peer, counselors, whether the intervention was
+
+105
+00:24:31.840 --> 00:24:36.140
+Suzanne Colby: adapted for young people specifically in any other way?
+
+106
+00:24:36.140 --> 00:24:57.119
+Eden Evins: Yes, it was, it was, it was, you know, we've been doing behavioral interventions for smoking cessation for 25 years, but… and so we did use a backbone, you know, that comes from the American Lung Association, you know, we pull from all the… but it was fully rewritten, and the videos were entirely targeted at, sort of, 18-year-olds.
+
+107
+00:24:57.120 --> 00:24:58.510
+Eden Evins: Yeah.
+
+108
+00:24:59.370 --> 00:25:00.909
+Eden Evins: Okay, I'm done.
+
+109
+00:25:02.070 --> 00:25:04.880
+Suzanne Colby: Thank you. I'm going to stop there to make time for other questions.
+
+110
+00:25:05.640 --> 00:25:22.290
+Justin White: Sounds great, thanks so much. So, Suzanne had actually mentioned this, but I will ask if you want to expand on it, but what do you think was the magic sauce that helped you get such great retention rates, almost perfect, in this trial, is a question from Jonathan Folt.
+
+111
+00:25:22.480 --> 00:25:47.359
+Eden Evins: Yeah, hey, Jonathan. I think that we had a very low bar for giving us our primary outcome measure, right? I'll show you that the treatment uptake rates are not 100%, right? They didn't take all their pills, they didn't come to all of their visits, and it was a little different that people on Varenicline came to more of their behavioral sessions a little bit than the people on placebo.
+
+112
+00:25:47.450 --> 00:26:10.610
+Eden Evins: But we had a very low bar. They didn't have to come for an hour and a half assessment. They could talk to us for literally 90 seconds, if that's all they would give us, to give us their primary outcome measure, and to do the cotinine if they were claiming they were abstinent, right? So we don't have complete outcome data in all of those people. We have our primary outcome in all of those people. And we really…
+
+113
+00:26:12.130 --> 00:26:36.409
+Eden Evins: emphasize from the start. You know, a lot of people drop out because they're not successful because they feel ashamed. You know, from the start, this is hard, you know, and whatever you're doing, you're successful… it's a success because you're here. So we really want to see you, and if you feel like you don't want to show up, that's when we really want you to show up. You know, just the counterintuitive, to… and I think the alliance amongst the… our therapists were
+
+114
+00:26:36.410 --> 00:26:44.609
+Eden Evins: fantastic, and they really did. We told them, your first job is not to get people to quit, your first job is to make an alliance with your patients, right?
+
+115
+00:26:44.610 --> 00:27:01.430
+Eden Evins: So I think that worked. You know, and I literally got on the phone with the last… there was something like 40 that they couldn't get outcome data on. I literally, got on the phone and called these last 40 people to track them down and get their primary outcome data. So,
+
+116
+00:27:01.810 --> 00:27:04.380
+Eden Evins: Call me crazy, but that's… that's what we did.
+
+117
+00:27:05.080 --> 00:27:24.719
+Justin White: There's a couple questions about the cotinine test. So somebody's asking what brand you used, and if you're able to share how much it costs. And then there's another question about, over what period following, tobacco or nicotine exposure can the test
+
+118
+00:27:24.850 --> 00:27:31.549
+Justin White: Reliably detect, use. And it says, yeah.
+
+119
+00:27:31.710 --> 00:27:56.030
+Eden Evins: Yeah, so always, you know, cotinine and CO are, are, do not confirm 7 days of abstinence. They, you know, it's always this sort of split outcome of self-report of 7 days of abstinence, plus this bio-verification. For CO, it's about 24 hours, optimistically, and for cotinine, it's about 72 hours, optimistically, right? So it's…
+
+120
+00:27:56.100 --> 00:28:01.479
+Eden Evins: So, you know, you're not bio-verifying 7 days of abstinence at each of those.
+
+121
+00:28:01.480 --> 00:28:17.119
+Eden Evins: four visits for the primary outcome measure. I can see if it's in the paper, and I'm happy if you collect their name and email to put them in touch with our program director for the brand and the cost for the cotinine strips.
+
+122
+00:28:17.460 --> 00:28:31.379
+Justin White: Great, thanks. There's a question which is in the chat that everybody might not be able to see from Mike Pesko. Could you comment more on the need to focus on exclusive e-cigarette users versus people that use e-cigarettes plus other tobacco products?
+
+123
+00:28:31.380 --> 00:28:55.630
+Eden Evins: So I don't think you need to make it exclusive, and, you know, they could have been using pouches to come into this trial, it's just that there weren't pouches at the time, and towards the end of the trial, some people did use pouches as well as e-cigarettes. I think the only thing you would want to do is to modify the language in your behavioral intervention to be inclusive of these other products, if that's what you're trying to do. Because of the sort of,
+
+124
+00:28:55.630 --> 00:29:19.190
+Eden Evins: sort of debate, shall we say, within our field of, you know, whether vaping… vaping cessation in somebody who regularly smokes is just gonna drive their smoking. We didn't want… we want to just stay out of that argument and just to take kids, because we think it's a really common phenomenon of kids who vape and are addicted to vapes and or pouches, or, you know, who've never smoked, and so that's what we were after in this.
+
+125
+00:29:19.190 --> 00:29:28.900
+Eden Evins: In this, in this study. So we both avoided the sort of controversy, I hope, and we, we addressed, I think, a, you know, a real…
+
+126
+00:29:29.390 --> 00:29:38.119
+Eden Evins: In some ways, target of Tobacco company marketing, kids who've never smoked, you know, with a non-combusted product.
+
+127
+00:29:38.450 --> 00:30:01.130
+Justin White: So maybe I'll ask you one more quick question, then we can move to the results and come back to the others if there's time at the end. We've had… somebody says, we've had adult participants in substance use disorder studies that are lost to follow-up due to phone numbers no longer being in service, or no service unless connected to free Wi-Fi. Did your study provide devices to participants?
+
+128
+00:30:01.130 --> 00:30:25.800
+Eden Evins: Great question. No, we did not. But we got 3 ways of contacting people. So, you know, and mostly it wasn't their home or their family, it was their, them, their, their, their phone, their, some social media way that we could DM them, and for some people, a friend of theirs, right? So, we got 3 contacts, or maybe it was a phone and an email, and a social media contact, like, you know, we could…
+
+129
+00:30:25.850 --> 00:30:47.850
+Eden Evins: DM them through, I don't know what platform, but, Snapchat or something, maybe, I don't know, but, so that we, we, up front, because we, we were working with… we read Kevin's great papers that I think, you know, missed on their primary outcome for smoking cessation with adolescents, I think largely due to, non-adherence, so they didn't get exposed to the treatment.
+
+130
+00:30:47.850 --> 00:30:53.310
+Eden Evins: So we really wanted to keep them in and get them as much as possible exposed to the treatment.
+
+131
+00:30:53.850 --> 00:31:18.249
+Justin White: Great, thanks. So, I'd encourage the audience to keep the questions coming through the Q&A panel, and if we don't have a chance to get through all of them, or if you want to discuss with the speaker directly with your microphones enabled, you're welcome to attend Top of the Tops immediately following this webinar, and if you're interested, you can copy the meeting room URL that's posted in the chat now, so that you'll be able to join that live discussion once the webinar concludes.
+
+132
+00:31:18.250 --> 00:31:20.890
+Justin White: And I will turn it back over to you, Eden to continue.
+
+133
+00:31:20.890 --> 00:31:45.879
+Eden Evins: Thanks for the great questions, everybody. This is really fun. That's the most fun part for me. So, this addresses, really, this next slide addresses some of the questions that, you know, we had, you know, study completion. We have, we had primary outcome data in 97% of the people, and we had, drug adherence assessed with pill counts at about, showing that
+
+134
+00:31:45.880 --> 00:32:09.820
+Eden Evins: about 70% of pills were taken. That's by the pill count, and we had video evidence of over half of the verinicline doses and 42% of placebo doses. So, you know, we didn't have 90% per protocol adherence to the study, but we have outcome data in 97% of people, which we were just really pleased about.
+
+135
+00:32:09.840 --> 00:32:33.369
+Eden Evins: And then for the behavioral counseling, I mentioned that it ended up being higher in the vaniclin group than the placebo group. And, you know, you can read into… we don't have definitive understanding of what that was about, but certainly, you know, I come from the schizophrenia research world, where if you're testing an antipsychotic in an acutely psychotic person, you know.
+
+136
+00:32:33.370 --> 00:32:58.370
+Eden Evins: the drug adherence is much higher than the placebo adherence, because it's working better, it's providing some relief, and I would hope that's what's happening here, but I certainly don't know. We did a second look at the counseling adherence, which was how… what percent of people attended at least 80% of the visits, and that was… looked really good. We had 78% of those assigned to Varenicline, and then 60% of those
+
+137
+00:32:58.370 --> 00:33:15.469
+Eden Evins: randomly assigned to placebo attended at least 80% of their sessions. So, it was decent, I would say. Not perfect. I'd love to see, you know, higher, but, you know, these are in kids. You know, half are in college and half are still in high school.
+
+138
+00:33:16.050 --> 00:33:40.990
+Eden Evins: So, the results. As I mentioned, the primary outcome is continuous abstinence in the last month of the intervention, and what we had was astonishing, especially to me, especially since I was hedging against no effective drug, that the behavioral therapy was gonna work. You know, I sort of thought that there'd be… we were worried that there wouldn't be a difference between these red and green arms.
+
+139
+00:33:40.990 --> 00:33:59.329
+Eden Evins: and that we would see a difference between the green and blue arms, right? But in the end, it was the medication that won the day, with over half of those assigned to Vareniclin, plus counseling, plus the texting app, achieving continuous abstinence for the last month of treatment.
+
+140
+00:33:59.330 --> 00:34:11.320
+Eden Evins: compared to 14% of those who got counseling, and TIQ, the texting app, and versus 6% of those who got the texting app.
+
+141
+00:34:11.320 --> 00:34:22.379
+Eden Evins: Now, this just brought up so many questions for me, right? So there's two papers showing how great the texting app is, but it was for non-bio-verified abstinence.
+
+142
+00:34:22.670 --> 00:34:35.720
+Eden Evins: That's all I can figure, because their severity, dependence, and age and all were comparable to ours, but they're showing, like, you know, 25% abstinence. Don't quote me, it's roughly that. But, but,
+
+143
+00:34:35.929 --> 00:34:37.320
+Eden Evins: And,
+
+144
+00:34:37.570 --> 00:35:02.099
+Eden Evins: you know, we were delighted with this counseling. People seemed to really like the counseling. Our adherence rates were good, but yet it was not as effective as we had hoped. So this is why you do studies, because you're going to get results you don't quite expect. We were delighted at the clarity of the finding here, so that, you know, I figured now.
+
+145
+00:35:02.100 --> 00:35:26.609
+Eden Evins: Like, you know, if you've got a teenager who's vaping, the average pediatrician is not going to reach for vernaclin before this trial. And now, it's pretty clear. I think they should probably reach for vernaclin if the person is, meets, you know, has, withdrawal symptoms, or meets, meets for, for, dependents. And again, in this trial, it was moderate to severe.
+
+146
+00:35:26.610 --> 00:35:30.819
+Eden Evins: dependents, based on the ECDI score.
+
+147
+00:35:31.530 --> 00:35:56.419
+Eden Evins: And here, we just graph out 7-day point prevalence abstinence rates, so they're obviously higher, because, you know, these people didn't meet for 4-week continuous abstinence, but we're up above 60% of abstinence at the end of treatment for 7-day point prevalence abstinence. And you just, you see here that they start to separate. Even the quit date we had in here.
+
+148
+00:35:56.420 --> 00:36:20.749
+Eden Evins: between week 3 and 4. So they're starting to separate even before the quit date. And you can see the behavioral arms just really never tick off, and they never separate, throughout. And so we had more and more people attaining abstinence, as, as, as the treatment went on, certainly through the first 6 weeks. That's a pretty steep slope for.
+
+149
+00:36:20.750 --> 00:36:24.330
+Eden Evins: For attaining 70 point prevalence abstinence.
+
+150
+00:36:27.000 --> 00:36:50.949
+Eden Evins: And then, for, craving, which, you know, I, I first got into, you know, got interested in Vernaclin a long time ago, and it just had come out, and one of my patients in the clozapine clinic, had been put on, Varenicline by my mentor at the time, Don Goff, and, you know, he had been two of, in two of my previous smoking cessation studies.
+
+151
+00:36:50.950 --> 00:37:15.230
+Eden Evins: And both times had quit, once with bupropion and once with bupropion plus NRT, but both times he had relapsed almost immediately after stopping the medication. And this day, this person walked by my office, it was about lunchtime, and he lived with a brother who had schizophrenia who smoked, and a mom who smoked, and he smoked about 3 packs a day. And he walked by my office, and he did this classic
+
+152
+00:37:15.610 --> 00:37:23.609
+Eden Evins: you know, he walked by, he looked at me, and went past my office, and then literally backed up, and looked in and said, you know, Dr. Evans.
+
+153
+00:37:24.110 --> 00:37:26.269
+Eden Evins: I forgot to smoke today.
+
+154
+00:37:26.850 --> 00:37:51.789
+Eden Evins: he was astonished. And it turns out Don had put him on Vareniclin, and that was when I got interested in Vareniclin for that population. And to me, forgetting to smoke means you're not having cravings. So, sorry, that's a long, long way to get around interpreting this slide. But you can see that the craving is starting to separate by two weeks. So, you know, you're getting steady state right around here, and it was right around here that the absence
+
+155
+00:37:51.790 --> 00:38:16.720
+Eden Evins: rates started to separate. And we've just… we haven't published it yet, we've just finished a nice mediation paper showing that reduction in craving, is responsible for an enormous amount of the effect of Renaquin in this study, and there's no effect, mediation-wise for these other symptoms, like nicotine withdrawal symptoms. If you take the craving question out.
+
+156
+00:38:16.720 --> 00:38:24.220
+Eden Evins: out of the Minnesota scale, there's… it really mediates none of the effect of Renaquin on,
+
+157
+00:38:24.500 --> 00:38:36.449
+Eden Evins: Abstinence, even though there was a significant effect, you know, measured weekly, we had a lot of power, to… and… and so, in a pretty well-powered, analysis, this…
+
+158
+00:38:36.450 --> 00:38:56.619
+Eden Evins: there is a significant effect of Renaquin, but in the mediation… of Renaquin on withdrawal, but it didn't mediate outcomes. And then this is anxiety and depressed mood, and similarly, this is a statistically significant effect, measured four times throughout the trial, but it didn't mediate the effect.
+
+159
+00:38:56.880 --> 00:39:19.800
+Eden Evins: But one thing that is you're definitely not seeing anxiety and depression get worse, and I think it's significant because sort of anxiety and depression are part of the withdrawal syndrome, and even though the Varenicline-treated people are having much higher abstinence rates, they're not having higher anxiety and depression, even as part of the nicotine withdrawal syndrome.
+
+160
+00:39:20.400 --> 00:39:21.740
+Eden Evins: If that makes sense.
+
+161
+00:39:21.840 --> 00:39:44.190
+Eden Evins: Okay, and so how well tolerated was it? We're really seeing no separation from Renaquin from placebo or the non-drug randomized group. On, sort of, any AE. You're seeing no separation on neuropsychiatric adverse events. In fact, it's higher on.
+
+162
+00:39:44.190 --> 00:40:05.850
+Eden Evins: without the behavioral treatment and medicine than either of the other groups, numerically. There's not statistical significance here. I was very interested in initiation of regular tobacco use during the trial. We had 3 people, 5 people total, who initiated,
+
+163
+00:40:05.850 --> 00:40:10.490
+Eden Evins: Combusted tobacco use, but none of those were amongst those who had quit vaping.
+
+164
+00:40:10.500 --> 00:40:26.370
+Eden Evins: Right, so it was basically initiating… initiating poly use. We didn't see any substitution of, sort of vaping cessation leading to, or, you know, even being in the same person, having uptake of combusted tobacco use, so we were pleased about that.
+
+165
+00:40:27.720 --> 00:40:52.420
+Eden Evins: So, what did we see? We saw certainly an effect on nausea was greater in those with Renaquin, no surprise. Also, vivid dreams and insomnia. And we saw more bloating for some reason in both the drug and placebo group than the TIQ group, don't know, but we saw more anxiety and depression numerically in the placebo and
+
+166
+00:40:52.420 --> 00:41:11.910
+Eden Evins: TIQ group, and no difference in mood dis- mood disturbances. So, so this really, it looks the same as EGLES and other trials in terms of, AEs to expect with variclin, so no difference in this younger group.
+
+167
+00:41:12.890 --> 00:41:36.710
+Eden Evins: And just briefly, Jody Gilman and my group wanted to look at, cannabis co-use. You know, is there some, is there a different message for pediatricians to treat somebody with vaping, nicotine vaping alone versus nicotine vaping plus cannabis use? And we're a little bit surprised to see that the answer is no.
+
+168
+00:41:36.710 --> 00:42:01.710
+Eden Evins: If we looked at frequency of use, these are abstinence rates, across the board, by… in those with no use of cannabis, using less than 4 times a week, and using more than 4 times a week. There's just really no correlation. And same with number of cannabis use disorder symptoms. So if they had 0 to 7,
+
+169
+00:42:01.710 --> 00:42:14.730
+Eden Evins: symptoms, 40% absence rate, 8 to 11 symptoms, just a little bit lower, and more than 12 symptoms, so quite, quite high, CUDA score, still not different.
+
+170
+00:42:14.930 --> 00:42:39.920
+Eden Evins: And so that's interesting. There's a little back and forth of letters in addiction this last couple months, because, this is not what was, reported by, Kevin Gray's group in South Carolina, and Kevin was on this trial, but, and Aaron McClure as well, who was, who was on this trial. So, I think we need to do more work in this area.
+
+171
+00:42:39.920 --> 00:42:52.310
+Eden Evins: To understand, whether there's interplay, and whether kids who are vaping are different from people who are using smoked tobacco in terms of the impact of cannabis use on their odds of success with cessation.
+
+172
+00:42:56.350 --> 00:43:04.099
+Eden Evins: that's just more of the same, just… this is just the stats. I think the pictures tell the story there.
+
+173
+00:43:04.100 --> 00:43:29.070
+Eden Evins: And so, lessons learned! To me, braniclin and near-peer support is effective and very well tolerated for nicotine vaping cessation in adolescents and young adults, with or without comorbid cannabis use. And unfortunately, as I've reported in a number of, sort of, psychiatric groups, behavioral support alone is just not
+
+174
+00:43:29.070 --> 00:43:48.959
+Eden Evins: effective, with placebo, so same expectancies of having a medicine, and the TIQ texting app alone was really not effective for, bio-verified, nicotine vaping abstinence, it, you know,
+
+175
+00:43:48.960 --> 00:44:13.950
+Eden Evins: in… in our hands. So this was our fantastic, study team. Randy Schuster was co-PI, Corey Cather, has been my behavioral scientist for my, you know, co-creator for my entire career. She, she adapted the behavioral intervention for, for… for the young
+
+176
+00:44:13.950 --> 00:44:32.350
+Eden Evins: younger, participants. Gladys Potches has run… run our labs for going on 21 years, so she basically supervised all of the running of all of the bioverification and, and, and supervised the CRCs in general.
+
+177
+00:44:32.540 --> 00:44:50.469
+Eden Evins: Our stats team was David Schoenfeld, who is now happily in retirement, so he helped design the study, but then, Harrison Reeder analyzed the study. And then our, these three people are our, behavioral inter… interventionists,
+
+178
+00:44:50.470 --> 00:44:58.150
+Eden Evins: who are now off in graduate school, becoming physicians and psychologists. And then,
+
+179
+00:44:58.150 --> 00:45:09.950
+Eden Evins: Kevin Gray and Sharon Levy, were consultants on the project. So, thanks for your… your time. I… I'd love to… I think we've got good time for questions, so I would love that.
+
+180
+00:45:10.480 --> 00:45:18.149
+Justin White: Fantastic. So I will turn it back over to our discussant, Suzanne Colby, to see if she has any other questions or comments at this point.
+
+181
+00:45:19.110 --> 00:45:27.580
+Suzanne Colby: Yeah, thank you, I'd love to ask a few more. Eden… I was interested in the…
+
+182
+00:45:27.760 --> 00:45:33.280
+Suzanne Colby: Very small number who initiated smoking, when quitting vaping.
+
+183
+00:45:33.280 --> 00:45:36.499
+Eden Evins: Nobody initiated when quitting vaping.
+
+184
+00:45:36.500 --> 00:45:50.449
+Suzanne Colby: Right, it was zero, and then I think it was 2% who had not quit vaping, but took up smoking. Is that correct? Yeah. Yeah. Yeah, so fantastic outcome and alleviates concerns.
+
+185
+00:45:50.450 --> 00:46:02.770
+Suzanne Colby: In a 2026 ASH survey of adults in the UK, 19%, you probably know this, reported trying to quit vaping by using cigarettes as a cessation aid.
+
+186
+00:46:02.770 --> 00:46:11.860
+Suzanne Colby: And that made me wonder if you used any specific techniques in your approach to head off that outcome. So, in other words.
+
+187
+00:46:11.860 --> 00:46:18.660
+Suzanne Colby: Was part of your counseling intervention to cover information on the continuum of risk of tobacco products?
+
+188
+00:46:18.660 --> 00:46:43.509
+Eden Evins: You know, it's interesting. I had an eye-popping conversation at around midnight in a Cumberland Farms a few years ago, where somebody was buying Marlboros, and explaining to the guy she was buying them from that those vapes were so dangerous, she'd gone back to smoking. And I was astonished. And I had a little conversation with her, you know, those bystander conversations can be treacherous, but
+
+189
+00:46:43.510 --> 00:46:55.739
+Eden Evins: But, we absolutely talked about the continuum of risk. You know, and what are the risks of vapes, and then… but then how do they compare to the risk of smoking? So we didn't…
+
+190
+00:46:56.110 --> 00:47:20.390
+Eden Evins: So, you know, and we, you know, nothing is better than vaping is better than smoking, and the difference between vaping and smoking is big. But we tried to really be descriptive of what we saw as the risks of vaping, and it wasn't just the risk of, you know, what you're inhaling, right? And the known inflammatory sort of reaction.
+
+191
+00:47:20.390 --> 00:47:26.400
+Eden Evins: You know, an effect on sports, if you're… but also the risk of addiction to, to, to,
+
+192
+00:47:26.400 --> 00:47:50.400
+Eden Evins: to nicotine and to going on to smoking, but we even brought in animal data, which I'm very convinced by, which is essentially, you know, pretreatment with nicotine, shifting the addiction curve to the left for opioids and for cocaine. There's work done in Eric Kandel's lab, now 20 years ago.
+
+193
+00:47:50.400 --> 00:48:15.150
+Eden Evins: which a lot of people in the tobacco field poo-poo that, but I… I think these were amazing studies, and it's since been shown, and only for adolescents, it's since been shown for cannabis. But the first study was a… was a nicotine pretreatment before giving cocaine, and it shifted, you know, from immediate early gene expression to histone deacetylase unwrapping to conditioned
+
+194
+00:48:15.150 --> 00:48:22.920
+Eden Evins: to, like, the condition place preference for the animals shifted to the left. But if you gave cocaine first before nicotine, you didn't see that.
+
+195
+00:48:23.040 --> 00:48:39.980
+Eden Evins: Right? So, it seemed to make cocaine more addictive, and cocaine doesn't seem to need help being more addictive, but it seemed to make it so. And same for opioids. So, we did talk to them about that as well, so we… you know, as a risk of any nicotine use.
+
+196
+00:48:42.350 --> 00:48:58.230
+Suzanne Colby: Thank you. I wanted to shift gears a bit to talk about bioverification of your nicotine outcomes, which is such a critical component of this trial, and thank you for demonstrating that this is feasible.
+
+197
+00:48:58.230 --> 00:49:07.630
+Suzanne Colby: To be done in a pretty large-scale, remotely conducted trial. I hope that becomes the standard for us. I wondered whether you had
+
+198
+00:49:07.780 --> 00:49:20.419
+Suzanne Colby: self-report as a comparison, and whether you had looked at the discrepancies between self-report and the bio essays, or if you only used the saliva test as your outcome measure and didn't
+
+199
+00:49:21.550 --> 00:49:23.010
+Suzanne Colby: Ask self-report.
+
+200
+00:49:23.260 --> 00:49:31.980
+Eden Evins: Oh, yeah, no, no, the outcome was self-report of 7-day of abstinence plus a negative cotinine, right?
+
+201
+00:49:31.980 --> 00:49:32.370
+Suzanne Colby: Okay.
+
+202
+00:49:32.370 --> 00:49:47.410
+Eden Evins: you know, we didn't have a lot of people claiming that they were abstinent that didn't pan out on the assay, but they knew they were going to get the assay, so that may have kept them more on the straight and narrow, if you will.
+
+203
+00:49:47.410 --> 00:49:49.100
+Suzanne Colby: Not in my trials, but…
+
+204
+00:49:49.100 --> 00:49:54.300
+Eden Evins: Yeah, we didn't really have… there's probably a handful of times when it didn't.
+
+205
+00:49:54.300 --> 00:49:54.670
+Suzanne Colby: Yeah.
+
+206
+00:49:54.770 --> 00:49:56.560
+Eden Evins: Okay.
+
+207
+00:49:56.740 --> 00:50:02.719
+Suzanne Colby: So you haven't really analyzed the discrepancy, but your sense of the data is that the discrepancy rate was low?
+
+208
+00:50:02.950 --> 00:50:04.190
+Eden Evins: Yeah, I mean.
+
+209
+00:50:04.660 --> 00:50:08.619
+Eden Evins: I'll shoot an email over now, to see if we… Yeah. Yeah.
+
+210
+00:50:09.550 --> 00:50:11.840
+Suzanne Colby: Awesome. And then,
+
+211
+00:50:13.350 --> 00:50:27.399
+Suzanne Colby: I guess my final question that I'll ask for now is what your thoughts are on admin… administering this intervention in a completely remote way and scaling up. Like, are you thinking about the potential for…
+
+212
+00:50:27.400 --> 00:50:38.729
+Suzanne Colby: a trial that's national in scope, or maybe that reaches into hard-to-reach, underserved areas like rural communities? What are you thinking about for next steps?
+
+213
+00:50:38.730 --> 00:50:54.390
+Eden Evins: Well, it's funny you should ask. The… there's a trial starting in a month, that's gonna be done through the Clinical Trials Network, that's gonna… but it's gonna be tough. It's gonna be 14 to 16-year-olds.
+
+214
+00:50:54.430 --> 00:51:00.069
+Eden Evins: So it's a… and it's just a two-arm trial, which, with,
+
+215
+00:51:00.360 --> 00:51:17.709
+Eden Evins: I think eventually there'll be 9 sites. I think there are 11 sites now, so, so, so anywhere between 9 and 11 sites, and the Scottishau and Kevin Gray are the, are the main PIs. Will be a site. Sharon Levy, who was in this trial, will be a site also in Boston.
+
+216
+00:51:17.710 --> 00:51:28.899
+Eden Evins: So, that'll be conducted in 300 kids over… over 3 years. So, so it should be… it should read out, you know, relatively quickly as these trials go.
+
+217
+00:51:30.700 --> 00:51:31.920
+Suzanne Colby: Yeah, fantastic.
+
+218
+00:51:31.920 --> 00:51:54.250
+Eden Evins: little level, and it's built on… I just sent him all of our SOPs last week, so it's gonna be all of these same… he's gonna have clinicians, though, which I'm… I'm a little sorry. I really wish that he was doing… you know, it's hard to get peer, you know, counselors who are 14 to 16, but I think you could get 19- and 20-year-olds, which…
+
+219
+00:51:54.310 --> 00:51:57.830
+Eden Evins: I mean, a 20-year-old is very old to a 14-year-old, so maybe it's no.
+
+220
+00:51:57.830 --> 00:51:58.149
+Suzanne Colby: That's right.
+
+221
+00:51:58.150 --> 00:52:05.710
+Eden Evins: to a 50-year-old, but I bet it is. So I wish we were doing that. That's not going to be part of the protocol.
+
+222
+00:52:05.710 --> 00:52:21.449
+Suzanne Colby: Yeah, I mean, incidentally, we recently did focus groups with high school students. It was a different topic, it was who would they like to see do interventions on social media literacy and related to alcohol, and they definitely wanted college students. Yeah.
+
+223
+00:52:21.450 --> 00:52:40.749
+Eden Evins: So I wish we were doing that, but we will have remote cotinines, we'll have, video, documented adherence of meds, and I think it'll be also the same sort of go to the mat to get your outcome measure from everybody, short, you know, short of showing up, you know, knocking on their door.
+
+224
+00:52:40.750 --> 00:52:47.949
+Suzanne Colby: Yeah, I love the fact that you called the last 40 people, I think that's awesome. I'm gonna save time for the audience, so I'm gonna sign off for now.
+
+225
+00:52:48.350 --> 00:53:05.270
+Justin White: Okay, thank you. So, I'm sure people are very interested in this future study and what that finds. There are a bunch of questions. Some of these might be just yes, no, just to get through some of them. Feel free to keep brief answers. The first is just whether you collected any information on
+
+226
+00:53:05.270 --> 00:53:11.559
+Justin White: Where individuals were obtaining their nicotine-containing products.
+
+227
+00:53:11.560 --> 00:53:18.490
+Justin White: Point… pointing out that the federal Tobacco 21 law does make it illegal, and any thoughts on that?
+
+228
+00:53:18.490 --> 00:53:43.489
+Eden Evins: So I got my 18-year-old high school student at the time to show me where they get their vapes, and we went to one of the gas stations on the highway here, Route 2 in Massachusetts in Concord, and I waited in the car while he, 18, walked in, and not only bought vapes, but bought 3 flavors of vapes. They're behind… they weren't on display, they were in the back room, but so flavored vapes have been outlawed in Massachusetts.
+
+229
+00:53:43.490 --> 00:53:55.090
+Eden Evins: for a number of years, and so he not only was 18 and bought vapes, and so it's just… but the answer is no, we didn't collect it, because it's just so, so easy.
+
+230
+00:53:55.500 --> 00:54:01.190
+Justin White: Okay, and did you collect anything on the types of e-cigarette devices that participants were using, any chance?
+
+231
+00:54:01.190 --> 00:54:12.979
+Eden Evins: I think we did. We're not going to analyze it, but it's in our timeline follow-back to some extent. Same for the kind of cannabis they're using, and an attempt on the dose of cannabis, but it's just so hard to standardize.
+
+232
+00:54:12.980 --> 00:54:22.029
+Justin White: Yeah. And how about, if… did you collect anything on whether participants were using NRT that they got on their own,
+
+233
+00:54:23.130 --> 00:54:25.089
+Justin White: Outside of the trial, presumably.
+
+234
+00:54:25.230 --> 00:54:33.949
+Eden Evins: I don't think there was a sing… yeah, we collected concomitant meds and asked about that. I don't think there was a single incident of that.
+
+235
+00:54:34.700 --> 00:54:45.420
+Justin White: Interesting, okay. Somebody else is asking about, whether ownership of a digital device was required, and how you handled confidentiality or privacy issues.
+
+236
+00:54:46.240 --> 00:55:07.649
+Eden Evins: We… yep, they had to have some way to connect. We could… they could come in person if they wanted to, so… but everybody had either a computer or a phone. But some people came in, so… so, you know, you had to either be able to get to our center easily, or… or be able to connect by,
+
+237
+00:55:07.650 --> 00:55:12.509
+Eden Evins: Video app, and I forget which… we used, I think, our patient…
+
+238
+00:55:12.510 --> 00:55:28.979
+Eden Evins: you know, encrypted Zoom through Mass General, so the same thing we use clinically. And confidentiality, you know, we reminded kids to not have people walking by in the background, or to, you know, to go to a private place, but it was largely up to them to do that.
+
+239
+00:55:29.430 --> 00:55:39.650
+Justin White: Okay. And how easy was the remote cotinine, process for, participants to get? Did they have a relatively easy time doing it?
+
+240
+00:55:39.650 --> 00:56:04.180
+Eden Evins: They did… the main thing that we had was that they would… they would be… these are kids, so they'd be at class, and they would not have brought it with them, you know, and we'd have to schedule another session to meet with them just to do the cotinine. I think that was pretty common, and I think with an older cohort who's a little more stable and will be joining from, you know, their house, that would be easier. But we… we were forever trying to get kids
+
+241
+00:56:04.180 --> 00:56:19.020
+Eden Evins: to just, you know, put some in their backpack so they had them with them, but often we had to… and that's where, you know, our young, our near peers kind of bent over backwards to get the visits done, even if they had to be done in two parts.
+
+242
+00:56:19.060 --> 00:56:19.620
+Eden Evins: Yeah.
+
+243
+00:56:19.620 --> 00:56:32.010
+Justin White: Okay. Another person is asking, did Varennequin side effects lead to any subjects, stopping it altogether, and if there was total discontinuation, how you handled it in analysis?
+
+244
+00:56:32.860 --> 00:56:51.980
+Eden Evins: Oh, every, every, you know, as randomized, so analyzed. So we had 2 people on Vernoclin and one person on placebo stop their study meds due to AEs, and then 4 people on Vernaclin and 1 on placebo reduced their dose due to an AE.
+
+245
+00:56:52.410 --> 00:56:58.530
+Eden Evins: So, it was very small, but… and we just… they stayed in the analysis as they were randomized.
+
+246
+00:56:58.880 --> 00:57:09.939
+Justin White: Great. Somebody else is asking about, whether there were effects of being on Varennequin on alcohol use. You looked at, cannabis, it seemed. Did the Vrennaquin, group reduce alcohol.
+
+247
+00:57:09.940 --> 00:57:21.730
+Eden Evins: I don't think so, I don't think I have that in here. Let me just look… The alcohol use was, let's see, it's a good question, and I think we were unimpressed, but it wasn't…
+
+248
+00:57:22.440 --> 00:57:28.059
+Eden Evins: So, the alcohol use was in, so…
+
+249
+00:57:29.170 --> 00:57:43.849
+Eden Evins: 99% of the kids assigned to Vanoclin, 91% of those on placebo, and 95% on those in the TIQ arm had used any alcohol in the last 30 days. But their…
+
+250
+00:57:43.850 --> 00:57:51.330
+Eden Evins: their average days used per week was from 0.9 to 1.4. And…
+
+251
+00:57:51.330 --> 00:58:07.589
+Eden Evins: so they didn't use very often, and their audit scores, ranged from 5 to 7. So they were quite low. So there's not a lot of room to move with that, and that's really why we looked at cannabis, because it was just,
+
+252
+00:58:08.020 --> 00:58:20.040
+Eden Evins: But we didn't see an effect of reniquin treatment on cannabis, and I don't think we… we did look at that in the alcohol… in the cannabis paper.
+
+253
+00:58:20.040 --> 00:58:21.250
+Justin White: Yeah, that's what I was thinking.
+
+254
+00:58:21.250 --> 00:58:39.249
+Eden Evins: Okay, sorry, I think you should have… you answered the question. I think we did not see an effect, on, on alcohol or an effect of alcohol use on, the effect of Renaquin, for, vaping cessation. I think there was no effect either way of either drug.
+
+255
+00:58:40.390 --> 00:58:48.900
+Justin White: Okay, great. I think we are at time, so, I will now turn it over to our MC to take us out. Thank you so much.
+
+256
+00:58:50.000 --> 00:58:58.010
+Yemisi Obasemo: Yeah, we're out of time, however, if you still have burning questions or thoughts for Eden Heavens, you can join us for
+
+257
+00:58:58.010 --> 00:59:13.610
+Yemisi Obasemo: Tops of the Tops, an interactive group discussion, and to join, please copy the Zoom meeting room URL posted in the chat, and switch rooms with us once the event concludes. We would also leave this webinar room open for an extra minute.
+
+258
+00:59:13.610 --> 00:59:18.030
+Yemisi Obasemo: after the end, to give everyone a chance to copy the URL.
+
+259
+00:59:18.030 --> 00:59:30.790
+Yemisi Obasemo: which is bit.ly slash topsmeetings, all lowercase. Thank you to our presenter, to our moderator, and our discussants, and finally, thank you.
+
+260
+00:59:30.790 --> 00:59:38.519
+Yemisi Obasemo: to the audience of 119 people for your participation, and I hope you have a tops-notch weekend.
+
